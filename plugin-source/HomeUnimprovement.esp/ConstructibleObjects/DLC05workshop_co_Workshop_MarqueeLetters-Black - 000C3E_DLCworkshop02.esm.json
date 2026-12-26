@@ -1,0 +1,39 @@
+{
+  "FormKey": "000C3E:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_Workshop_MarqueeLetters-Black",
+  "PickUpSound": "000DEA:DLCworkshop02.esm",
+  "PutDownSound": "000DE9:DLCworkshop02.esm",
+  "Components": [
+    {
+      "Component": "01FAB7:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000C3C:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249FD0:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 5
+    }
+  ]
+}

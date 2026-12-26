@@ -1,0 +1,42 @@
+{
+  "FormKey": "1B8817:Fallout4.esm",
+  "EditorID": "workshop_co_MilkVendingMachine01",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "017E84:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "1B4ACC:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

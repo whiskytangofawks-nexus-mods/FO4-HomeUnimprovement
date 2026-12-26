@@ -1,0 +1,10 @@
+{
+  "FormKey": "000042:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterStorage02Containers",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Containers"
+  }
+}

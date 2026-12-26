@@ -1,0 +1,49 @@
+{
+  "FormKey": "050390:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_KK_Suckers",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "ParameterOneRecord": "03684F:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100886607
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "05038F:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A075:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 5
+    }
+  ]
+}

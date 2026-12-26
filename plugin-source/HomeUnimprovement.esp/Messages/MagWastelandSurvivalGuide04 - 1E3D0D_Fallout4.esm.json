@@ -1,0 +1,10 @@
+{
+  "FormKey": "1E3D0D:Fallout4.esm",
+  "EditorID": "MagWastelandSurvivalGuide04",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You've collected an issue of the Wasteland Survival Guide!\r\n\r\nYou are now able to build Display Cases at settlement workshops."
+  },
+  "DisplayTime": 3,
+  "Swf": "Components\\Magazine perks\\MP_Wasteland Survival Guide.swf"
+}

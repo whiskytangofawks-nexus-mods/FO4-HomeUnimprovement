@@ -1,0 +1,104 @@
+{
+  "FormKey": "06E5A4:Fallout4.esm",
+  "MajorRecordFlagsRaw": 8208,
+  "EditorID": "NpcCouchOfficeSit01Dogmeat01",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-66, -45, 0",
+    "Second": "68, 26, 69"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Couch"
+  },
+  "Model": {
+    "File": "SetDressing\\Office\\OfficeCouch01.nif",
+    "Data": "0x04000000030000000000000001000000000000006F89465364647300514B8577B6E5403064647300514B8577A80C95D064647300514B8577"
+  },
+  "Keywords": [
+    "18F692:Fallout4.esm",
+    "030BB2:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "05E900:Fallout4.esm",
+    "020596:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000334:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "30, 0, 0",
+      "EntryTypes": [
+        "Front",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "-30, 0, 0",
+      "EntryTypes": [
+        "Front",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "-15, 60, 0",
+      "Keyword": "021AD0:Fallout4.esm",
+      "EntryTypes": [
+        "Front",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

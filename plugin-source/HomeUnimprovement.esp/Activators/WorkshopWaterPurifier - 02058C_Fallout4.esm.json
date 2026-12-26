@@ -1,0 +1,75 @@
+{
+  "FormKey": "02058C:Fallout4.esm",
+  "EditorID": "WorkshopWaterPurifier",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-64, -112, -64",
+    "Second": "232, 61, 321"
+  },
+  "PreviewTransform": "112DD3:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Water Pump"
+  },
+  "Model": {
+    "File": "SetDressing\\WaterPumps\\WaterPumpMedium01.nif",
+    "Data": "0x0400000004000000020000000200000002000000D210FEA664647300E1EA9AB40B7CF8C564647300E1EA9AB462F091FC6464730038973CEA15952D2564647300E1EA9AB4E00000000600000076BA2DF56267736D73E0703A79E7D0B96267736D73E0703A"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 50,
+      "DESTCount": 2
+    },
+    "Stages": [
+      {
+        "HealthPercent": 100
+      },
+      {
+        "Index": 1,
+        "ModelDamageStage": 1,
+        "Flags": [
+          "Destroy"
+        ],
+        "SequenceName": "Destroy"
+      }
+    ]
+  },
+  "Keywords": [
+    "03037E:Fallout4.esm",
+    "054BA4:Fallout4.esm",
+    "0A56F5:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000330:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "000332:Fallout4.esm",
+      "Value": 10.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "2233CB:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

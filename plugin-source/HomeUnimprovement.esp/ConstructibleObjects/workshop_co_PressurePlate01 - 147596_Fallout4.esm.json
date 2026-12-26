@@ -1,0 +1,47 @@
+{
+  "FormKey": "147596:Fallout4.esm",
+  "EditorID": "workshop_co_PressurePlate01",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABC:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "146EB7:Fallout4.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "Categories": [
+    "16AC67:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 70
+    }
+  ]
+}

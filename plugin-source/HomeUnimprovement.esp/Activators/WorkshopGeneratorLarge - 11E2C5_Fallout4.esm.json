@@ -1,0 +1,73 @@
+{
+  "FormKey": "11E2C5:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "WorkshopGeneratorLarge",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-113, -150, 0",
+    "Second": "91, 129, 333"
+  },
+  "PreviewTransform": "0F902F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Generator - Large"
+  },
+  "Model": {
+    "File": "SetDressing\\Generators\\GeneratorLarge01.nif",
+    "Data": "0x040000000A0000000200000004000000030000002C16879C646473005D782DF7F57A81FF646473005D782DF71B7C459D646473005D782DF7C21043FE646473005D782DF742C2039F646473005D782DF79BAE05FC646473005D782DF78547D01C646473005D782DF7DCF9961E646473005D782DF7EB93541F646473005D782DF70F2C2A00646473001CDB88C5540000006A000000EE2F64406267736DCF72C779547E6DD96267736DCF72C779C24E6AAE6267736DCF72C779"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 300,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Destroy"
+        ],
+        "Model": {
+          "File": "SetDressing\\Generators\\GeneratorLarge01Hulk.nif",
+          "Data": "0x040000000A0000000100000004000000030000002C16879C646473005D782DF7F57A81FF646473005D782DF71B7C459D646473005D782DF7C21043FE646473005D782DF742C2039F646473005D782DF79BAE05FC646473005D782DF78547D01C646473005D782DF7DCF9961E646473005D782DF7EB93541F646473005D782DF70F2C2A00646473001CDB88C506000000EE2F64406267736DCF72C779547E6DD96267736DCF72C779C24E6AAE6267736DCF72C779"
+        }
+      }
+    ]
+  },
+  "Keywords": [
+    "04455B:Fallout4.esm",
+    "054BA4:Fallout4.esm",
+    "0A56F5:Fallout4.esm",
+    "1690A4:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "00032E:Fallout4.esm",
+      "Value": 15.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "MajorFlags": [
+    "RandomAnimStart"
+  ]
+}

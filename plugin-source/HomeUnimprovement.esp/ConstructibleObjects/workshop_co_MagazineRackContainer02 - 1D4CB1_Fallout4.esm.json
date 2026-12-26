@@ -1,0 +1,57 @@
+{
+  "FormKey": "1D4CB1:Fallout4.esm",
+  "EditorID": "workshop_co_MagazineRackContainer02",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "04A09E:Fallout4.esm",
+        "ParameterOneNumber": 303262,
+        "ParameterTwoRecord": "000582:Fallout4.esm",
+        "ParameterTwoNumber": 1410
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "1D4A72:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000041:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

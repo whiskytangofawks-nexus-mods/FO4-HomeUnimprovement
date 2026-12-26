@@ -1,0 +1,51 @@
+{
+  "FormKey": "000C2F:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_WorkshopBuilderClothing01",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 10
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Builds clothing from its inventory when powered. Use a connected terminal to set what to build."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000C2D:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249FCE:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 15
+    }
+  ]
+}

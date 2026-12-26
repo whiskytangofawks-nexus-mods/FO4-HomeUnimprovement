@@ -1,0 +1,38 @@
+{
+  "FormKey": "019354:Fallout4.esm",
+  "EditorID": "workshop_co_Prewar_Cabinet_Garage",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 8
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "019356:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "118F5B:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

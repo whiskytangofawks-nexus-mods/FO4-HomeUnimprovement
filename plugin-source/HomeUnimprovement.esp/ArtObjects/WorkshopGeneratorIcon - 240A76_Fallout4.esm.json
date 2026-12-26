@@ -1,0 +1,18 @@
+{
+  "FormKey": "240A76:Fallout4.esm",
+  "EditorID": "WorkshopGeneratorIcon",
+  "ObjectBounds": {
+    "First": "-53, -36, 0",
+    "Second": "37, 40, 88"
+  },
+  "PreviewTransform": "125ABF:Fallout4.esm",
+  "Keywords": [
+    "16AC66:Fallout4.esm",
+    "05B0C4:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "SetDressing\\Generators\\GeneratorSmall01.nif",
+    "Data": "0x04000000030000000200000001000000010000004C4E348A646473005D782DF7952232E9646473005D782DF78BCBE709646473005D782DF706000000540000006E52A0596267736DCF72C779"
+  },
+  "Type": "MagicCasting"
+}

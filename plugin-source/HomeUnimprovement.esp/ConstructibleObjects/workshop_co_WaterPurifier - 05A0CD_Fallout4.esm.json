@@ -1,0 +1,54 @@
+{
+  "FormKey": "05A0CD:Fallout4.esm",
+  "EditorID": "workshop_co_WaterPurifier",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FA9A:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 15
+    },
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "059ACC:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Must be placed in the water."
+  },
+  "CreatedObject": "02058C:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "118F62:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "FormKey": "249FB6:Fallout4.esm",
+  "EditorID": "WorkshopMenu01Display",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Storage"
+  },
+  "Items": [
+    "000044:HomeUnimprovement.esp",
+    "000042:HomeUnimprovement.esp",
+    "000041:HomeUnimprovement.esp",
+    "249FB7:Fallout4.esm",
+    "249FBB:Fallout4.esm",
+    "249FBA:Fallout4.esm",
+    "249FB9:Fallout4.esm"
+  ]
+}

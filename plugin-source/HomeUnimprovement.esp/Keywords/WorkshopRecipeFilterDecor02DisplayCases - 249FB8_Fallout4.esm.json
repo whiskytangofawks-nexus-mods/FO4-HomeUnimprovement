@@ -1,0 +1,10 @@
+{
+  "FormKey": "249FB8:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterDecor02DisplayCases",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Storage"
+  }
+}

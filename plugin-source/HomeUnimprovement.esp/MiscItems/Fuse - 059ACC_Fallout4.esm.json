@@ -1,0 +1,19 @@
+{
+  "FormKey": "059ACC:Fallout4.esm",
+  "EditorID": "Fuse",
+  "ObjectBounds": {
+    "First": "-1, -1, 0",
+    "Second": "1, 1, 9"
+  },
+  "PreviewTransform": "0276A8:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fuse"
+  },
+  "Model": {
+    "File": "Props\\Fuse01.nif",
+    "Data": "0x04000000030000000000000001000000010000005CE4262C64647300B7D70CE18588204F64647300B7D70CE19B61F5AF64647300B7D70CE186BDBD756267736DAEEF2E19"
+  },
+  "Value": 8,
+  "Weight": 0.1
+}

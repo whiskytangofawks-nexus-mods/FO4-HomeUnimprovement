@@ -1,0 +1,19 @@
+{
+  "FormKey": "05821A:Fallout4.esm",
+  "EditorID": "CigarettePack",
+  "ObjectBounds": {
+    "First": "-2, -1, 0",
+    "Second": "2, 1, 10"
+  },
+  "PreviewTransform": "248C96:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pack of Cigarettes"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigarettePack.nif",
+    "Data": "0x040000000300000000000000010000000000000068A7AA4A64647300606F69B2B1CBAC2964647300606F69B2AF2279C964647300606F69B2"
+  },
+  "Value": 12,
+  "Weight": 0.1
+}

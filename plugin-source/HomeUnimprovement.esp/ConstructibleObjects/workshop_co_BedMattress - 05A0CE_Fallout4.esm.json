@@ -1,0 +1,30 @@
+{
+  "FormKey": "05A0CE:Fallout4.esm",
+  "EditorID": "workshop_co_BedMattress",
+  "PickUpSound": "02B016:Fallout4.esm",
+  "PutDownSound": "02B017:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "060EC7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "020C40:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000008:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

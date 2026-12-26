@@ -1,0 +1,24 @@
+{
+  "FormKey": "1A5664:Fallout4.esm",
+  "EditorID": "workshop_co_RadioDiamondCity",
+  "Components": [
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Tuned to Diamond City Radio."
+  },
+  "CreatedObject": "143AD1:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "16AC69:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "1AB88D:Fallout4.esm",
+  "EditorID": "HighPoweredMagnet",
+  "ObjectBounds": {
+    "First": "-14, -13, 0",
+    "Second": "13, 13, 8"
+  },
+  "PreviewTransform": "23E9FC:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "High-Powered Magnet"
+  },
+  "Model": {
+    "File": "Props\\BOS_Magnet.nif",
+    "Data": "0x04000000040000000000000002000000010000005EE2C94864647300B7D70CE1878ECF2B64647300B7D70CE199671ACB64647300B7D70CE171D5D693646473001CDB88C5957A3E656267736DAEEF2E19"
+  },
+  "Value": 50,
+  "Weight": 5.0
+}

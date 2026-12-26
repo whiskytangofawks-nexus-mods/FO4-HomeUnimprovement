@@ -1,0 +1,10 @@
+{
+  "FormKey": "000018:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterSettlerStations",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Settler Stations"
+  }
+}

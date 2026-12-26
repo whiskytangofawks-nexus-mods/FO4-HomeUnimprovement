@@ -1,0 +1,16 @@
+{
+  "FormKey": "118F65:Fallout4.esm",
+  "EditorID": "WorkshopMenu01SettlerStations02Vendors",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Shops"
+  },
+  "Items": [
+    "1102F9:Fallout4.esm",
+    "118F6B:Fallout4.esm",
+    "118F67:Fallout4.esm",
+    "118F66:Fallout4.esm",
+    "118F68:Fallout4.esm",
+    "118F6A:Fallout4.esm"
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "FormKey": "01F6A3:Fallout4.esm",
+  "MajorRecordFlagsRaw": 8208,
+  "EditorID": "NpcCouchFederalistSit01",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-114, -46, -1",
+    "Second": "113, 33, 79"
+  },
+  "PreviewTransform": "1A03D0:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Couch"
+  },
+  "Model": {
+    "File": "SetDressing\\FederalistFurniture\\FederalistCouch01.nif",
+    "Data": "0x0400000006000000000000000200000002000000BD95063A64647300BE643C4CBEC6255A646473000BD80002D00CFF53646473000BD800020960F930646473000BD8000217892CD0646473000BD80002A02FF0BA646473000BD80002FD0C35D96267736DC23D64062A2320766267736DC23D6406"
+  },
+  "Keywords": [
+    "18F692:Fallout4.esm",
+    "030BB2:Fallout4.esm",
+    "020596:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000334:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerEntryPoints": [
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    },
+    {
+      "Type": [
+        "Sit"
+      ],
+      "Points": [
+        "Front",
+        "Right",
+        "Left"
+      ]
+    }
+  ],
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "0, 12, 0",
+      "EntryTypes": [
+        "Front",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "70, 12, 0",
+      "EntryTypes": [
+        "Front",
+        "Right",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "-70, 12, 0",
+      "EntryTypes": [
+        "Front",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

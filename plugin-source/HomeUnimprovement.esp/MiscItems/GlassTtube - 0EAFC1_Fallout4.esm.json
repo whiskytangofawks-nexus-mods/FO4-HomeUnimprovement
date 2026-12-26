@@ -1,0 +1,25 @@
+{
+  "FormKey": "0EAFC1:Fallout4.esm",
+  "EditorID": "GlassTtube",
+  "ObjectBounds": {
+    "First": "-2, -2, 0",
+    "Second": "2, 2, 16"
+  },
+  "PreviewTransform": "248C93:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Test Tube"
+  },
+  "Model": {
+    "File": "Props\\Lab\\TTube.nif",
+    "Data": "0x0400000003000000000000000200000001000000AD98353A64647300B810976CB371E0DA64647300B810976CDA8E9291646473001CDB88C58D4726D06267656DAEEF2E19"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "058224:Fallout4.esm",
+  "EditorID": "Lighter",
+  "ObjectBounds": {
+    "First": "0, -3, 0",
+    "Second": "0, 3, 6"
+  },
+  "PreviewTransform": "248D60:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Flip Lighter"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\Lighter.nif",
+    "Data": "0x040000000400000000000000020000000100000061AAB57C64647300606F69B2B8C6B31F64647300606F69B2A62F66FF64647300606F69B2CDE992D8646473001CDB88C5CC4314436267736DA98A0DB6"
+  },
+  "Value": 12,
+  "Weight": 0.25
+}

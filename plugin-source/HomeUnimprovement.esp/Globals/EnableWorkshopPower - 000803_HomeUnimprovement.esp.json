@@ -1,0 +1,7 @@
+{
+  "MutagenObjectType": "GlobalFloat",
+  "FormKey": "000803:HomeUnimprovement.esp",
+  "EditorID": "EnableWorkshopPower",
+  "Data": 0.0,
+  "OutputChar": true
+}

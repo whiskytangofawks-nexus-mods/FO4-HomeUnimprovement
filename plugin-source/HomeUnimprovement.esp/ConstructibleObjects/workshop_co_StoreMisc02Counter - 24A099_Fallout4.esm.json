@@ -1,0 +1,61 @@
+{
+  "FormKey": "24A099:Fallout4.esm",
+  "EditorID": "workshop_co_StoreMisc02Counter",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "00000F:Fallout4.esm",
+      "Count": 1200
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Produces income based on the total population. Makes settlements happier."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0D75E2:Fallout4.esm",
+        "ParameterOneNumber": 882146
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04D88D:Fallout4.esm",
+        "ParameterOneNumber": 317581
+      }
+    }
+  ],
+  "CreatedObject": "24A07D:Fallout4.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "118F6B:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 20
+    }
+  ]
+}

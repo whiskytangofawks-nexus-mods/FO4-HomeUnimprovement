@@ -1,0 +1,66 @@
+{
+  "FormKey": "0517C4:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_NukacadeAtomicRollerBall",
+  "PickUpSound": "056E91:DLCNukaWorld.esm",
+  "PutDownSound": "056E8F:DLCNukaWorld.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100665345,
+        "ParameterTwoRecord": "0003E8:Fallout4.esm",
+        "ParameterTwoNumber": 1000
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100665345,
+        "ParameterTwoRecord": "0005DC:Fallout4.esm",
+        "ParameterTwoNumber": 1500
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "019987:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "24A077:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 30
+    }
+  ]
+}

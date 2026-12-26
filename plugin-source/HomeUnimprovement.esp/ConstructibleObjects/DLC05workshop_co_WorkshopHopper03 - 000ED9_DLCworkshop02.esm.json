@@ -1,0 +1,51 @@
+{
+  "FormKey": "000ED9:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_WorkshopHopper03",
+  "PickUpSound": "02B00F:Fallout4.esm",
+  "PutDownSound": "02B00E:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 8
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Stores objects delivered by a conveyor belt."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000ED8:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249FCF:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 50
+    }
+  ]
+}

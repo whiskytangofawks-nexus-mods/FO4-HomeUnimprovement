@@ -1,0 +1,24 @@
+{
+  "FormKey": "106DA2:Fallout4.esm",
+  "EditorID": "WorkshopMenuMain",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Main Menu"
+  },
+  "Items": [
+    "11FBD3:Fallout4.esm",
+    "000007:HomeUnimprovement.esp",
+    "106DA3:Fallout4.esm",
+    "1B4AAE:Fallout4.esm",
+    "106DA4:Fallout4.esm",
+    "118F61:Fallout4.esm",
+    "118F62:Fallout4.esm",
+    "118F60:Fallout4.esm",
+    "249E4B:Fallout4.esm",
+    "24A008:Fallout4.esm",
+    "24A0DC:Fallout4.esm",
+    "00001D:HomeUnimprovement.esp",
+    "249FB6:Fallout4.esm",
+    "000014:HomeUnimprovement.esp"
+  ]
+}

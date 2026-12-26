@@ -1,0 +1,17 @@
+{
+  "FormKey": "00001D:HomeUnimprovement.esp",
+  "EditorID": "WorkshopMenu01CraftingStations",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Crafting Stations"
+  },
+  "Items": [
+    "000023:HomeUnimprovement.esp",
+    "00001E:HomeUnimprovement.esp",
+    "00001F:HomeUnimprovement.esp",
+    "000020:HomeUnimprovement.esp",
+    "000021:HomeUnimprovement.esp",
+    "000022:HomeUnimprovement.esp",
+    "000036:HomeUnimprovement.esp"
+  ]
+}

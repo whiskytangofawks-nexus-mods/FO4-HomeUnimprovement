@@ -1,0 +1,18 @@
+{
+  "FormKey": "08E36F:Fallout4.esm",
+  "EditorID": "Cigar_Off01",
+  "ObjectBounds": {
+    "First": "-5, 0, 0",
+    "Second": "5, 0, 0"
+  },
+  "PreviewTransform": "248C7F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cigar"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\Cigar_Off.nif",
+    "Data": "0x0400000003000000000000000100000000000000F09D837164647300606F69B229F1851264647300606F69B2371850F264647300606F69B2"
+  },
+  "Value": 1
+}

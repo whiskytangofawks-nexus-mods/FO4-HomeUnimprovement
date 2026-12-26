@@ -1,0 +1,43 @@
+{
+  "FormKey": "249EDC:Fallout4.esm",
+  "EditorID": "workshop_co_SuperMutantTotems",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "01FA98:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "249EDB:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "238D8C:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 35
+    }
+  ]
+}

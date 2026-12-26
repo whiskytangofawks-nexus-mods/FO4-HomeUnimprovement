@@ -1,0 +1,10 @@
+{
+  "FormKey": "000020:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCrafting02Weapons",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Weapons"
+  }
+}

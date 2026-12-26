@@ -1,0 +1,31 @@
+{
+  "FormKey": "05A0D2:Fallout4.esm",
+  "EditorID": "workshop_co_Lightbulb",
+  "PickUpSound": "0196AF:Fallout4.esm",
+  "PutDownSound": "0196B7:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "05A0D3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "0560DF:Fallout4.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "MenuArtObject": "23C9B7:Fallout4.esm",
+  "Categories": [
+    "1D2A91:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

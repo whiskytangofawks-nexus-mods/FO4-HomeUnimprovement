@@ -1,0 +1,42 @@
+{
+  "FormKey": "1BDDB8:Fallout4.esm",
+  "EditorID": "workshop_co_FastTravelTarget",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Only 1 per location. Moves the fast travel arrival point."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "1BDDBB:Fallout4.esm",
+        "ParameterOneNumber": 1826235
+      }
+    }
+  ],
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "118F64:Fallout4.esm",
+    "237B63:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 70
+    }
+  ]
+}

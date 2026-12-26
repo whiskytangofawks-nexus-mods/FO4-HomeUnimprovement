@@ -1,0 +1,38 @@
+{
+  "FormKey": "22B602:Fallout4.esm",
+  "EditorID": "workshop_co_WireFenceNoPost",
+  "PickUpSound": "0196B2:Fallout4.esm",
+  "PutDownSound": "0196BC:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "22B601:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "1C5AA7:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

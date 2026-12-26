@@ -1,0 +1,35 @@
+{
+  "FormKey": "1931F4:Fallout4.esm",
+  "EditorID": "workshop_co_FoodCarrot",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "0F742E:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0366BF:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "05A0C7:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Can only be placed in dirt."
+  },
+  "CreatedObject": "0F5D8F:Fallout4.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "MenuArtObject": "1A90C7:Fallout4.esm",
+  "Categories": [
+    "118F61:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

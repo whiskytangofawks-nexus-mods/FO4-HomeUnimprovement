@@ -1,0 +1,25 @@
+{
+  "FormKey": "176052:Fallout4.esm",
+  "EditorID": "ChemistrySetBeaker03",
+  "ObjectBounds": {
+    "First": "-4, -4, 0",
+    "Second": "4, 4, 9"
+  },
+  "PreviewTransform": "248C93:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chemistry Jar"
+  },
+  "Model": {
+    "File": "Props\\ChemistrySet\\ChemistrySetBeaker03.nif",
+    "Data": "0x040000000400000000000000020000000100000094A1ED9864647300C59690924DCDEBFB64647300C59690928A48387864647300C59690920F2C2A00646473001CDB88C5F9F12E346267656D76804C6E"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

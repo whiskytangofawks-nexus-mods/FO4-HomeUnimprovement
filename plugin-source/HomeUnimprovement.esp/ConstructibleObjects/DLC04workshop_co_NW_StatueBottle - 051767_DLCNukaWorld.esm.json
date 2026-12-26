@@ -1,0 +1,66 @@
+{
+  "FormKey": "051767:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_NW_StatueBottle",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100665345,
+        "ParameterTwoRecord": "0003E8:Fallout4.esm",
+        "ParameterTwoNumber": 1000
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100665345,
+        "ParameterTwoRecord": "0005DC:Fallout4.esm",
+        "ParameterTwoNumber": 1500
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "050303:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A076:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 10
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "FormKey": "050386:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_GZ_Cutouts",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "01E34A:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100787018,
+        "ParameterTwoRecord": "0003E8:Fallout4.esm",
+        "ParameterTwoNumber": 1000
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "050385:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A072:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

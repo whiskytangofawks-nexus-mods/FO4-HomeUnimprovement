@@ -1,0 +1,25 @@
+{
+  "FormKey": "176054:Fallout4.esm",
+  "EditorID": "ChemistrySetCan01",
+  "ObjectBounds": {
+    "First": "-12, -5, 0",
+    "Second": "12, 5, 24"
+  },
+  "PreviewTransform": "23EC61:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Aluminum Canister"
+  },
+  "Model": {
+    "File": "Props\\ChemistrySet\\ChemistrySetCan01.nif",
+    "Data": "0x0400000003000000000000000100000001000000229FD84764647300C5969092FBF3DE2464647300C5969092E51A0BC464647300C59690924E6F7DE06267736D76804C6E"
+  },
+  "Value": 12,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

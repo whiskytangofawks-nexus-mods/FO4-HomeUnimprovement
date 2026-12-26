@@ -1,0 +1,25 @@
+{
+  "FormKey": "13FF44:Fallout4.esm",
+  "EditorID": "Institute_Examiner",
+  "ObjectBounds": {
+    "First": "-6, -4, 0",
+    "Second": "5, 4, 23"
+  },
+  "PreviewTransform": "23D8E7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ear Examiner"
+  },
+  "Model": {
+    "File": "Props\\Institute\\Institute_EyeExaminer.nif",
+    "Data": "0x0400000004000000000000000200000001000000F9A2F62364647300E4C3406120CEF04064647300E4C340613E2725A064647300E4C34061F908D512646473001CDB88C563033AAA6267736D991AD0C3"
+  },
+  "Value": 15,
+  "Weight": 0.75,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

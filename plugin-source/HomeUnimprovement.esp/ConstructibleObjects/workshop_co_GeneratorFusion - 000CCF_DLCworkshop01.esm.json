@@ -1,0 +1,77 @@
+{
+  "FormKey": "000CCF:DLCworkshop01.esm",
+  "EditorID": "workshop_co_GeneratorFusion",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 25
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 20
+    },
+    {
+      "Component": "01FA9F:Fallout4.esm",
+      "Count": 8
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 12
+    },
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 12
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 10
+    },
+    {
+      "Component": "075FE4:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "23AD12:Fallout4.esm",
+        "ParameterOneNumber": 2338066
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "1D2470:Fallout4.esm",
+        "ParameterOneNumber": 1909872
+      }
+    }
+  ],
+  "CreatedObject": "000CCE:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "16AC66:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 100
+    }
+  ]
+}

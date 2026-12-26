@@ -1,0 +1,46 @@
+{
+  "FormKey": "0011B1:DLCworkshop03.esm",
+  "EditorID": "DLC06_workshop_co_VaultDecorXmasTrees01",
+  "PickUpSound": "00133B:DLCworkshop03.esm",
+  "PutDownSound": "00133C:DLCworkshop03.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    }
+  ],
+  "CreatedObject": "0011A7:DLCworkshop03.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A04D:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 105
+    }
+  ]
+}

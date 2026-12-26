@@ -1,0 +1,47 @@
+{
+  "FormKey": "0009F1:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_WorkshopBus02",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 20
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "0009EF:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "238D8C:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 46
+    }
+  ]
+}

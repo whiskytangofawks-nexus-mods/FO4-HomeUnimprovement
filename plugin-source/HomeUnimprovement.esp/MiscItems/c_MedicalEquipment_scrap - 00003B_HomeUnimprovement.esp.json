@@ -1,0 +1,25 @@
+{
+  "FormKey": "00003B:HomeUnimprovement.esp",
+  "EditorID": "c_MedicalEquipment_scrap",
+  "ObjectBounds": {
+    "First": "-3, -13, 0",
+    "Second": "3, 13, 4"
+  },
+  "PreviewTransform": "248C8C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Medical Equipment"
+  },
+  "Model": {
+    "File": "Props\\SurgicalTools\\SurgicalScalpel.nif",
+    "Data": "0x0400000004000000000000000200000000000000EE4975AF64647300B3D7BF2E372573CC64647300B3D7BF2E29CCA62C64647300B3D7BF2ED51B1E3C646473001CDB88C5"
+  },
+  "Value": 10,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "FormKey": "051C16:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_WW_Trough",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Brahmin will tend to stay near their feed trough."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "ParameterOneRecord": "0431AB:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100938155
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "LocationHasKeyword",
+        "ParameterOneRecord": "083C9A:Fallout4.esm",
+        "ParameterOneNumber": 539802
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "050370:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "24A073:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 20
+    }
+  ]
+}

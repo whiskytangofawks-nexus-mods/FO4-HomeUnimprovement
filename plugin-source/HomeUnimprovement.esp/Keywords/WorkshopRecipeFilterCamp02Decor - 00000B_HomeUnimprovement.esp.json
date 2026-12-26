@@ -1,0 +1,10 @@
+{
+  "FormKey": "00000B:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCamp02Decor",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Miscellaneous"
+  }
+}

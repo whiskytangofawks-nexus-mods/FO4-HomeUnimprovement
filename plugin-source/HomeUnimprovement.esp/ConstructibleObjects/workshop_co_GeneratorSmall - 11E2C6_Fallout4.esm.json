@@ -1,0 +1,55 @@
+{
+  "FormKey": "11E2C6:Fallout4.esm",
+  "EditorID": "workshop_co_GeneratorSmall",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "059ACC:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "060AA3:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 2
+    },
+    {
+      "Component": "1AAD69:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "030386:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "16AC66:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 20
+    }
+  ]
+}

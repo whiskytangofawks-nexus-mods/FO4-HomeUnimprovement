@@ -1,0 +1,74 @@
+{
+  "FormKey": "058837:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "WorkshopGeneratorMedium",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-88, -62, -2",
+    "Second": "88, 76, 153"
+  },
+  "PreviewTransform": "0F9030:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Generator - Medium"
+  },
+  "Model": {
+    "File": "SetDressing\\Generators\\GeneratorMedium01.nif",
+    "Data": "0x04000000070000000100000003000000020000006227530B646473005D782DF7BB4B5568646473005D782DF73B991509646473005D782DF7E2F5136A646473005D782DF7FC1CC68A646473005D782DF70F2C2A00646473001CDB88C5A5A28088646473005D782DF7540000003D0B10696267736DCF72C779875A19F06267736DCF72C779"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 200,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "ModelDamageStage": 1,
+        "Flags": [
+          "Destroy"
+        ],
+        "Model": {
+          "File": "SetDressing\\Generators\\GeneratorMedium01Hulk.nif",
+          "Data": "0x04000000070000000100000003000000020000006227530B646473005D782DF7BB4B5568646473005D782DF73B991509646473005D782DF7E2F5136A646473005D782DF7FC1CC68A646473005D782DF70F2C2A00646473001CDB88C5A5A28088646473005D782DF7060000003D0B10696267736DCF72C779875A19F06267736DCF72C779"
+        }
+      }
+    ]
+  },
+  "Keywords": [
+    "04455B:Fallout4.esm",
+    "054BA4:Fallout4.esm",
+    "0A56F5:Fallout4.esm",
+    "1690A4:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "00032E:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "MajorFlags": [
+    "RandomAnimStart"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "FormKey": "000917:DLCworkshop01.esm",
+  "MajorRecordFlagsRaw": 131072,
+  "EditorID": "WorkshopStringofLights",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-4, -65, -25",
+    "Second": "3, 65, 0"
+  },
+  "Model": {
+    "File": "DLC02\\SetDressing\\Workshop\\WorkshopStringofLightbulbs01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Keywords": [
+    "03037E:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000339:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "249D41:Fallout4.esm",
+      "Value": 16.0
+    },
+    {
+      "ActorValue": "12722C:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "String of Lights"
+  },
+  "Time": -1,
+  "Radius": 512,
+  "Color": "#00E4CBB6",
+  "Flags": [
+    "0x1",
+    "OffByDefault"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 7.2174,
+  "FlickerPeriod": 1.0,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.0,
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "FormKey": "2381BB:Fallout4.esm",
+  "EditorID": "workshop_co_Loot_Woodcrate",
+  "PickUpSound": "0196B2:Fallout4.esm",
+  "PutDownSound": "0196BC:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "2381BA:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000042:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

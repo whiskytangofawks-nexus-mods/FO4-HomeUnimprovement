@@ -1,0 +1,25 @@
+{
+  "FormKey": "059B17:Fallout4.esm",
+  "EditorID": "LabBeaker",
+  "ObjectBounds": {
+    "First": "-5, -5, 0",
+    "Second": "5, 5, 19"
+  },
+  "PreviewTransform": "248C94:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Beaker"
+  },
+  "Model": {
+    "File": "Props\\Lab\\Beaker.nif",
+    "Data": "0x0400000004000000000000000200000001000000ECE8AEAA64647300B810976C839C30DC6464730038973CEAF2017B4A64647300B810976CDA8E9291646473001CDB88C5E3DF7C966267656D8B802A7F"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

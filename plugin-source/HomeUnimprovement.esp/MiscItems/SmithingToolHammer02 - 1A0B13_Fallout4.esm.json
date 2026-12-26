@@ -1,0 +1,27 @@
+{
+  "FormKey": "1A0B13:Fallout4.esm",
+  "EditorID": "SmithingToolHammer02",
+  "ObjectBounds": {
+    "First": "-3, -9, 0",
+    "Second": "3, 9, 2"
+  },
+  "PreviewTransform": "248D46:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Blacksmith Hammer"
+  },
+  "Model": {
+    "File": "Props\\SmithingTools\\SmithingToolHammer02.nif",
+    "Data": "0x0400000003000000000000000100000001000000838DA277646473001137F3D85AE1A414646473001137F3D8440871F4646473001137F3D87819A0B76267736D3109678A"
+  },
+  "PickUpSound": "034927:Fallout4.esm",
+  "PutDownSound": "034926:Fallout4.esm",
+  "Value": 3,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

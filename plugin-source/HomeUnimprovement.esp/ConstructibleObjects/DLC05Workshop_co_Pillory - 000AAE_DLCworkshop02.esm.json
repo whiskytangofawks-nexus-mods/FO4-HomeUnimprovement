@@ -1,0 +1,56 @@
+{
+  "FormKey": "000AAE:DLCworkshop02.esm",
+  "EditorID": "DLC05Workshop_co_Pillory",
+  "PickUpSound": "02B012:Fallout4.esm",
+  "PutDownSound": "02B013:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "05A0C4:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "For those who deserve punishment."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0277D0:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100825040
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetKeywordDataForCurrentLocation",
+        "ParameterOneRecord": "249FD7:Fallout4.esm",
+        "ParameterOneNumber": 2400215
+      }
+    }
+  ],
+  "CreatedObject": "000AAD:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "118F64:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 200
+    }
+  ]
+}

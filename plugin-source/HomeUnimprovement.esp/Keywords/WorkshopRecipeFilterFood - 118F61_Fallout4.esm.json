@@ -1,0 +1,10 @@
+{
+  "FormKey": "118F61:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterFood",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Crops"
+  }
+}

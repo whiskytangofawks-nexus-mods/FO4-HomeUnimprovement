@@ -1,0 +1,15 @@
+{
+  "FormKey": "22BC30:Fallout4.esm",
+  "EditorID": "WorkshopFoodIcon",
+  "ObjectBounds": {
+    "First": "-6, -6, 0",
+    "Second": "6, 6, 2"
+  },
+  "PreviewTransform": "22BC31:Fallout4.esm",
+  "Keywords": [],
+  "Model": {
+    "File": "Props\\FoodandFoodware\\MoldyFood01.nif",
+    "Data": "0x04000000030000000000000001000000010000004321AC6A64647300483B8F299A4DAA0964647300483B8F2984A47FE964647300483B8F290E00D06D6267736DC9C146DF"
+  },
+  "Type": "MagicCasting"
+}

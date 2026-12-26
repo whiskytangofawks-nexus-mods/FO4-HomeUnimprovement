@@ -1,0 +1,10 @@
+{
+  "FormKey": "1E3D13:Fallout4.esm",
+  "EditorID": "MagPicketFences01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You've collected an issue of Picket Fences!\r\n\r\nYou are now able to build Bobblehead Stands at settlement workshops."
+  },
+  "DisplayTime": 3,
+  "Swf": "Components\\Magazine perks\\MP_Picket Fences.swf"
+}

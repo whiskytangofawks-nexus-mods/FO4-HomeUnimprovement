@@ -1,0 +1,10 @@
+{
+  "FormKey": "16AC69:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterMechanical02Tech",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tech"
+  }
+}

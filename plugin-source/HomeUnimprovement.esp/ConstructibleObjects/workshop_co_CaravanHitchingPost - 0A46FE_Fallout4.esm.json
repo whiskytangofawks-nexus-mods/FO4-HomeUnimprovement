@@ -1,0 +1,74 @@
+{
+  "FormKey": "0A46FE:Fallout4.esm",
+  "EditorID": "workshop_co_CaravanHitchingPost",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "A spot for Bunker Hill caravans to visit."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "12221F:Fallout4.esm",
+        "ParameterOneNumber": 1188383,
+        "ParameterTwoRecord": "0001F4:Fallout4.esm",
+        "ParameterTwoNumber": 500
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "LocationHasKeyword",
+        "ParameterOneRecord": "083C9A:Fallout4.esm",
+        "ParameterOneNumber": 539802
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "LocationHasKeyword",
+        "ParameterOneRecord": "249FD7:Fallout4.esm",
+        "ParameterOneNumber": 2400215
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04D88D:Fallout4.esm",
+        "ParameterOneNumber": 317581
+      }
+    }
+  ],
+  "CreatedObject": "0A46FC:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "118F64:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 40
+    }
+  ]
+}

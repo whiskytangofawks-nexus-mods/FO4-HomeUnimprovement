@@ -1,0 +1,25 @@
+{
+  "FormKey": "176053:Fallout4.esm",
+  "EditorID": "ChemistrySetBeaker04",
+  "ObjectBounds": {
+    "First": "-5, -5, 0",
+    "Second": "5, 5, 11"
+  },
+  "PreviewTransform": "248C93:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Large Beaker"
+  },
+  "Model": {
+    "File": "Props\\ChemistrySet\\ChemistrySetBeaker04.nif",
+    "Data": "0x0400000004000000000000000200000001000000A3CB2F9964647300C59690927AA729FA64647300C5969092BD22FA7964647300C59690920F2C2A00646473001CDB88C56FC129436267656D76804C6E"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

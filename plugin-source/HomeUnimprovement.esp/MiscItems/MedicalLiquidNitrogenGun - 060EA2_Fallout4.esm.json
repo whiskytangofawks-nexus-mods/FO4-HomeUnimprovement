@@ -1,0 +1,25 @@
+{
+  "FormKey": "060EA2:Fallout4.esm",
+  "EditorID": "MedicalLiquidNitrogenGun",
+  "ObjectBounds": {
+    "First": "-9, -6, 0",
+    "Second": "6, 7, 33"
+  },
+  "PreviewTransform": "248C9C:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Medical Liquid Nitrogen Dispenser"
+  },
+  "Model": {
+    "File": "Props\\MedicalLiquidNitrogenDispenser.nif",
+    "Data": "0x04000000040000000000000002000000010000008066600064647300B7D70CE1590A666364647300B7D70CE147E3B38364647300B7D70CE1F38E12C4646473001CDB88C5C0A60ED66267736DAEEF2E19"
+  },
+  "Value": 12,
+  "Weight": 5.0,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

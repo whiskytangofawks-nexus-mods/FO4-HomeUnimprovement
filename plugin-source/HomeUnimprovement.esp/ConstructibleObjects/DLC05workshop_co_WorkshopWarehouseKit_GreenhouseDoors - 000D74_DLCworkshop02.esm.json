@@ -1,0 +1,43 @@
+{
+  "FormKey": "000D74:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_WorkshopWarehouseKit_GreenhouseDoors",
+  "PickUpSound": "0196B6:Fallout4.esm",
+  "PutDownSound": "0196BD:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "000D73:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249FAF:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 5
+    }
+  ]
+}

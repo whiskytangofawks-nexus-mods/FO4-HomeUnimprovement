@@ -1,0 +1,46 @@
+{
+  "FormKey": "005BBE:DLCworkshop03.esm",
+  "EditorID": "DLC06_workshop_co_VaultDecorVaultGirlStatue",
+  "PickUpSound": "001663:DLCworkshop03.esm",
+  "PutDownSound": "001665:DLCworkshop03.esm",
+  "Components": [
+    {
+      "Component": "05A0C4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    }
+  ],
+  "CreatedObject": "005BBF:DLCworkshop03.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A04A:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 5
+    }
+  ]
+}

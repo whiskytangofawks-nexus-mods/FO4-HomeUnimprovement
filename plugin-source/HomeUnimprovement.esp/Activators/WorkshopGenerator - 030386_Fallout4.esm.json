@@ -1,0 +1,78 @@
+{
+  "FormKey": "030386:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "EditorID": "WorkshopGenerator",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-53, -36, 0",
+    "Second": "37, 40, 88"
+  },
+  "PreviewTransform": "125ABF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Generator - Small"
+  },
+  "Model": {
+    "File": "SetDressing\\Generators\\GeneratorSmall01.nif",
+    "Data": "0x04000000030000000200000001000000010000004C4E348A646473005D782DF7952232E9646473005D782DF78BCBE709646473005D782DF706000000540000006E52A0596267736DCF72C779"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 100,
+      "DESTCount": 2,
+      "Flags": [
+        "VATSTargetable"
+      ]
+    },
+    "Stages": [
+      {
+        "HealthPercent": 100
+      },
+      {
+        "Index": 1,
+        "ModelDamageStage": 1,
+        "Flags": [
+          "Destroy"
+        ],
+        "SequenceName": "Destroy"
+      }
+    ]
+  },
+  "Keywords": [
+    "04455B:Fallout4.esm",
+    "054BA4:Fallout4.esm",
+    "0A56F5:Fallout4.esm",
+    "1690A4:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "00032E:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [],
+  "MajorFlags": [
+    "RandomAnimStart"
+  ]
+}

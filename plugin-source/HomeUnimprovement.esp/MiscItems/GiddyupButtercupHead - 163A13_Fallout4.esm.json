@@ -1,0 +1,40 @@
+{
+  "FormKey": "163A13:Fallout4.esm",
+  "MajorRecordFlagsRaw": 2048,
+  "EditorID": "GiddyupButtercupHead",
+  "Fallout4MajorRecordFlags": [
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-4, -9, 0",
+    "Second": "4, 9, 13"
+  },
+  "PreviewTransform": "23E9F9:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Giddyup Buttercup Head"
+  },
+  "Model": {
+    "File": "Props\\GiddyupButtercup\\Head.nif",
+    "Data": "0x040000000300000000000000010000000100000060F74420646473006DBE736FB99B4243646473006DBE736FA77297A3646473006DBE736FE59489C66267736DFFB499E1"
+  },
+  "Value": 36,
+  "Weight": 2.0,
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABC:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "MajorFlags": [
+    "0x800"
+  ]
+}

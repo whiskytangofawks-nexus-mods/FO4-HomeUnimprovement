@@ -1,0 +1,19 @@
+{
+  "FormKey": "05821C:Fallout4.esm",
+  "EditorID": "CigaretteCarton",
+  "ObjectBounds": {
+    "First": "-1, -10, 0",
+    "Second": "1, 10, 9"
+  },
+  "PreviewTransform": "248C95:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cigarette Carton"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigaretteCarton.nif",
+    "Data": "0x040000000300000000000000010000000000000018CDFDB064647300606F69B2C1A1FBD364647300606F69B2DF482E3364647300606F69B2"
+  },
+  "Value": 50,
+  "Weight": 1.0
+}

@@ -1,0 +1,23 @@
+{
+  "FormKey": "119B15:Fallout4.esm",
+  "EditorID": "workshop_co_BedSleepingBag",
+  "FormVersion": 112,
+  "PickUpSound": "02B016:Fallout4.esm",
+  "PutDownSound": "02B017:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "CreatedObject": "118F57:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000008:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

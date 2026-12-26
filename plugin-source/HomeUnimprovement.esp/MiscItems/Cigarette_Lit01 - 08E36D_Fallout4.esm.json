@@ -1,0 +1,18 @@
+{
+  "FormKey": "08E36D:Fallout4.esm",
+  "EditorID": "Cigarette_Lit01",
+  "ObjectBounds": {
+    "First": "-2, 0, 0",
+    "Second": "2, 0, 0"
+  },
+  "PreviewTransform": "2496CC:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Lit Cigarette"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\Cigarette_On.nif",
+    "Data": "0x0400000005000000010000000200000000000000B91CBDFF64647300606F69B2C4C867E564647300606F69B26070BB9C64647300606F69B2A230A3396464730038973CEA7E996E7C64647300606F69B2C7000000"
+  },
+  "Value": 1
+}

@@ -1,0 +1,42 @@
+{
+  "FormKey": "000F9A:HomeUnimprovement.esp",
+  "EditorID": "workshop_co_HomeStorageTrunk",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAAE:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 16
+    },
+    {
+      "Component": "01FAA5:Fallout4.esm",
+      "Count": 8
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000002:HomeUnimprovement.esp",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000042:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

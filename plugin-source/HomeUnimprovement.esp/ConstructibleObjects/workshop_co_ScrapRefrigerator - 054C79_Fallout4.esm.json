@@ -1,0 +1,34 @@
+{
+  "FormKey": "054C79:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapRefrigerator",
+  "FormVersion": 116,
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "106D98:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002D:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "05A0D3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "CreatedObject": "054C78:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

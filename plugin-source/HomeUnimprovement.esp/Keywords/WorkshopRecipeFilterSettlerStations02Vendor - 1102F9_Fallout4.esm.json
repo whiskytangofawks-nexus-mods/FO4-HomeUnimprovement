@@ -1,0 +1,10 @@
+{
+  "FormKey": "1102F9:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterSettlerStations02Vendor",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Shops"
+  }
+}

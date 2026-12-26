@@ -1,0 +1,33 @@
+{
+  "FormKey": "22BA2A:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapPrewar_Refrigerator_Broken",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "00002D:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "05A0D3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "034D44:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

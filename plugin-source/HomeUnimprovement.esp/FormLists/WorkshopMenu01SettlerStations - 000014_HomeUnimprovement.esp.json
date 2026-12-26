@@ -1,0 +1,16 @@
+{
+  "FormKey": "000014:HomeUnimprovement.esp",
+  "EditorID": "WorkshopMenu01SettlerStations",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Settler Stations"
+  },
+  "Items": [
+    "000018:HomeUnimprovement.esp",
+    "000016:HomeUnimprovement.esp",
+    "000017:HomeUnimprovement.esp",
+    "118F69:Fallout4.esm",
+    "118F65:Fallout4.esm",
+    "118F64:Fallout4.esm"
+  ]
+}

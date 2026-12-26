@@ -1,0 +1,25 @@
+{
+  "FormKey": "060ECF:Fallout4.esm",
+  "EditorID": "Paintbrush_01",
+  "ObjectBounds": {
+    "First": "-5, -9, 0",
+    "Second": "4, 14, 2"
+  },
+  "PreviewTransform": "06AAC0:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Paintbrush"
+  },
+  "Model": {
+    "File": "Props\\Paint\\Paintbrush.nif",
+    "Data": "0x0400000004000000000000000200000000000000A448C984646473002D3EF8347D24CFE7646473002D3EF83463CD1A07646473002D3EF8340F2C2A00646473001CDB88C5"
+  },
+  "Value": 2,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

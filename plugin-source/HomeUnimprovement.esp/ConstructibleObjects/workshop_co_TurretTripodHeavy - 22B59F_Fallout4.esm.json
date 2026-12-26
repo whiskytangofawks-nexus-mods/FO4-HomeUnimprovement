@@ -1,0 +1,69 @@
+{
+  "FormKey": "22B59F:Fallout4.esm",
+  "EditorID": "workshop_co_TurretTripodHeavy",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 16
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "01F278:Fallout4.esm",
+      "Count": 100
+    },
+    {
+      "Component": "01F669:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "154AD3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04A0DC:Fallout4.esm",
+        "ParameterOneNumber": 303324
+      }
+    }
+  ],
+  "CreatedObject": "1167A8:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "1DE915:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 32
+    }
+  ]
+}

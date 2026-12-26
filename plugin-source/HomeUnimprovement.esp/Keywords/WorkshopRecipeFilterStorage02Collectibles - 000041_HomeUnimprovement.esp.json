@@ -1,0 +1,10 @@
+{
+  "FormKey": "000041:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterStorage02Collectibles",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Collectibles"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "FormKey": "065DDB:Fallout4.esm",
+  "EditorID": "WorkshopFoodCornIcon",
+  "ObjectBounds": {
+    "First": "-2, -2, -8",
+    "Second": "2, 2, 8"
+  },
+  "PreviewTransform": "065DE0:Fallout4.esm",
+  "Keywords": [
+    "118F61:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Landscape\\Plants\\Ingredients\\Corn.nif",
+    "Data": "0x0400000003000000000000000100000001000000A9E8DF62646473008A103AF07084D901646473008A103AF06E6D0CE1646473008A103AF09C25E5986267736DD28D2CDE"
+  },
+  "Type": "MagicCasting"
+}

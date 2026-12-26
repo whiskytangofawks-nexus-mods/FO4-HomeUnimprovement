@@ -1,0 +1,18 @@
+{
+  "FormKey": "159F0A:Fallout4.esm",
+  "EditorID": "Cigar_SanFranOff",
+  "ObjectBounds": {
+    "First": "-5, 0, 0",
+    "Second": "5, 0, 0"
+  },
+  "PreviewTransform": "248C7F:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stogie"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigarSanFran_Off.nif",
+    "Data": "0x04000000030000000000000001000000000000001F0AD20964647300606F69B2C666D46A64647300606F69B2D88F018A64647300606F69B2"
+  },
+  "Value": 1
+}

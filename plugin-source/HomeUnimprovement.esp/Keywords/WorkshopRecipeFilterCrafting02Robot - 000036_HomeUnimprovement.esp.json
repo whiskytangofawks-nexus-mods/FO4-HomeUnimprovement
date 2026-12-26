@@ -1,0 +1,10 @@
+{
+  "FormKey": "000036:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCrafting02Robot",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Robot"
+  }
+}

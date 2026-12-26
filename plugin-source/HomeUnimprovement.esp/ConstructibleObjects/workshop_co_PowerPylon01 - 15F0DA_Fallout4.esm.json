@@ -1,0 +1,36 @@
+{
+  "FormKey": "15F0DA:Fallout4.esm",
+  "EditorID": "workshop_co_PowerPylon01",
+  "Components": [
+    {
+      "Component": "01FA9A:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "15D76F:Fallout4.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "Categories": [
+    "16AC67:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

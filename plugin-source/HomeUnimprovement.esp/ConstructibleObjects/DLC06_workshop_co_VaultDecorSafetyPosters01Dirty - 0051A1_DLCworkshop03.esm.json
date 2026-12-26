@@ -1,0 +1,55 @@
+{
+  "FormKey": "0051A1:DLCworkshop03.esm",
+  "EditorID": "DLC06_workshop_co_VaultDecorSafetyPosters01Dirty",
+  "PickUpSound": "001227:DLCworkshop03.esm",
+  "PutDownSound": "001228:DLCworkshop03.esm",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "0049FD:DLCworkshop03.esm",
+        "ParameterOneNumber": 83905021
+      }
+    }
+  ],
+  "CreatedObject": "005199:DLCworkshop03.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A04B:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 80
+    }
+  ]
+}

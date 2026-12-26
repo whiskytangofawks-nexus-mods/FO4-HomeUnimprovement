@@ -1,0 +1,27 @@
+{
+  "FormKey": "04D1F6:Fallout4.esm",
+  "EditorID": "Wrench02",
+  "ObjectBounds": {
+    "First": "-2, -18, 0",
+    "Second": "2, 18, 1"
+  },
+  "PreviewTransform": "248D5A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Combination Wrench"
+  },
+  "Model": {
+    "File": "Props\\Garage\\WrenchGarage02.nif",
+    "Data": "0x0400000004000000000000000200000001000000AA6013A8646473008ED54B8B730C15CB646473008ED54B8B6DE5C02B646473008ED54B8BD000F877646473001CDB88C5655719D06267736DEB572E60"
+  },
+  "PickUpSound": "034927:Fallout4.esm",
+  "PutDownSound": "034926:Fallout4.esm",
+  "Value": 1,
+  "Weight": 1.0,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

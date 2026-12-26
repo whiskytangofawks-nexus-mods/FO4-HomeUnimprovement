@@ -1,0 +1,35 @@
+{
+  "FormKey": "09DF9F:Fallout4.esm",
+  "EditorID": "workshop_co_FoodMutfruitPlant01",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "033102:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0366BF:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "05A0C7:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Can only be placed in dirt."
+  },
+  "CreatedObject": "09D107:Fallout4.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "MenuArtObject": "065DDD:Fallout4.esm",
+  "Categories": [
+    "118F61:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "FormKey": "00002E:HomeUnimprovement.esp",
+  "EditorID": "c_Electric_Motor",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Electric Motor"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 50,
+  "ScrapItem": "00002D:HomeUnimprovement.esp",
+  "ModScrapScalar": "1E8C91:Fallout4.esm"
+}

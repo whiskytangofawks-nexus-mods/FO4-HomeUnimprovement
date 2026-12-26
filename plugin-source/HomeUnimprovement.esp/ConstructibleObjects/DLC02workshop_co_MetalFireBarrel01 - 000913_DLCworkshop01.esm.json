@@ -1,0 +1,43 @@
+{
+  "FormKey": "000913:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_MetalFireBarrel01",
+  "PickUpSound": "02B012:Fallout4.esm",
+  "PutDownSound": "02B013:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "058224:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "059B02:Fallout4.esm",
+      "Count": 20
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000918:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "MenuArtObject": "00090F:DLCworkshop01.esm",
+  "Categories": [
+    "00000B:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

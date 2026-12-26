@@ -1,0 +1,55 @@
+{
+  "FormKey": "000AC1:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_FiringTarget01",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9A:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Switches power on or off each time it is struck."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000AC0:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "Categories": [
+    "16AC67:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 110
+    }
+  ]
+}

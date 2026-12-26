@@ -1,0 +1,50 @@
+{
+  "FormKey": "000918:DLCworkshop01.esm",
+  "MajorRecordFlagsRaw": 131072,
+  "EditorID": "workshopMetalFireBarrel",
+  "Fallout4MajorRecordFlags": [
+    "Dangerous_OffLimits_InteriorCell"
+  ],
+  "ObjectBounds": {
+    "First": "-42, -40, 0",
+    "Second": "43, 45, 102"
+  },
+  "Model": {
+    "File": "DLC02\\SetDressing\\Workshop\\WorkshopMetalBarrel01StaticFireGrating.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Properties": [
+    {
+      "ActorValue": "12722C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Fire Barrel"
+  },
+  "Time": -1,
+  "Radius": 256,
+  "Color": "#00DA916D",
+  "Flags": [
+    "0x1",
+    "Flicker"
+  ],
+  "FalloffExponent": 1.0,
+  "FOV": 90.0,
+  "NearClip": 7.0,
+  "FlickerPeriod": 0.333333,
+  "FlickerIntensityAmplitude": 0.45,
+  "FlickerMovementAmplitude": 0.5,
+  "Scalar": 1.0,
+  "Exponent": 2.0,
+  "FadeValue": 1.5,
+  "Gobo": "data\\Textures\\Effects\\Gobos\\WireBarrelGobo01_d.DDS",
+  "MajorFlags": [
+    "0x20000"
+  ]
+}

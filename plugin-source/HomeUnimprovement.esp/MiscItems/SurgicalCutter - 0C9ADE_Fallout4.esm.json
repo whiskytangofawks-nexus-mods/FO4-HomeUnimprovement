@@ -1,0 +1,25 @@
+{
+  "FormKey": "0C9ADE:Fallout4.esm",
+  "EditorID": "SurgicalCutter",
+  "ObjectBounds": {
+    "First": "-9, -2, 0",
+    "Second": "9, 2, 5"
+  },
+  "PreviewTransform": "248D4A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bone Cutter"
+  },
+  "Model": {
+    "File": "Props\\SurgicalTools\\SurgicalCutter.nif",
+    "Data": "0x04000000040000000000000002000000000000001A9536B964647300EFA9825EC3F930DA64647300EFA9825EDD10E53A64647300EFA9825E0F2C2A00646473001CDB88C5"
+  },
+  "Value": 8,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

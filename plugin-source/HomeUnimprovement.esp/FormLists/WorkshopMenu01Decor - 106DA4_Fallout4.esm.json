@@ -1,0 +1,17 @@
+{
+  "FormKey": "106DA4:Fallout4.esm",
+  "EditorID": "WorkshopMenu01Decor",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Decorations"
+  },
+  "Items": [
+    "06D5A3:Fallout4.esm",
+    "1B4AB1:Fallout4.esm",
+    "1B4AA8:Fallout4.esm",
+    "24A049:Fallout4.esm",
+    "24A071:Fallout4.esm",
+    "23843A:Fallout4.esm",
+    "1B4ACC:Fallout4.esm"
+  ]
+}

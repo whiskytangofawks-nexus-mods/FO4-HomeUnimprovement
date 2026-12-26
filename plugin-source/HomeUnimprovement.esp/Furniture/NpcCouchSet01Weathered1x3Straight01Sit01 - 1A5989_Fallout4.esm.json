@@ -1,0 +1,106 @@
+{
+  "FormKey": "1A5989:Fallout4.esm",
+  "MajorRecordFlagsRaw": 8208,
+  "EditorID": "NpcCouchSet01Weathered1x3Straight01Sit01",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-32, -80, 7",
+    "Second": "40, 88, 57"
+  },
+  "PreviewTransform": "0F9025:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Couch"
+  },
+  "Model": {
+    "File": "Furniture\\HighTech\\CouchSet01Clean1x3Straight01.nif",
+    "Data": "0x04000000070000000000000003000000030000008C5047CC64647300C41D1071553C41AF64647300C41D1071D5EE01CE64647300C41D10710C8207AD64647300C41D1071126BD24D64647300C41D10710F2C2A00646473001CDB88C54BD5944F64647300C41D1071C0D1C4BA6267736DE4238423056C301F6267736DD550C98A7A80CD236267736DE4238423",
+    "MaterialSwap": "1A723E:Fallout4.esm"
+  },
+  "Keywords": [
+    "18F692:Fallout4.esm",
+    "030BB2:Fallout4.esm",
+    "020596:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "000334:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0x00000000",
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "22, 66, 0",
+      "RotationZ": 90.00003,
+      "EntryTypes": [
+        "Front",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "22, -39, 0",
+      "RotationZ": 90.00003,
+      "EntryTypes": [
+        "Front",
+        "Right",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    },
+    {
+      "Enabled": true,
+      "Offset": "22, 9, 0",
+      "RotationZ": 90.00003,
+      "EntryTypes": [
+        "Front",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

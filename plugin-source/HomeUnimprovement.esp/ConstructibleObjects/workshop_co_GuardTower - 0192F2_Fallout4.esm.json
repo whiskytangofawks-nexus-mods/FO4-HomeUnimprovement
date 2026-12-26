@@ -1,0 +1,43 @@
+{
+  "FormKey": "0192F2:Fallout4.esm",
+  "EditorID": "workshop_co_GuardTower",
+  "PickUpSound": "0196B6:Fallout4.esm",
+  "PutDownSound": "0196BD:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 18
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "1D2468:Fallout4.esm",
+        "ParameterOneNumber": 1909864
+      }
+    }
+  ],
+  "CreatedObject": "0192E0:Fallout4.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "000016:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 10
+    }
+  ]
+}

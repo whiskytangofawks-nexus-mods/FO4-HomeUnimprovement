@@ -1,0 +1,19 @@
+{
+  "FormKey": "0E376E:Fallout4.esm",
+  "EditorID": "CigaretteCarton_PreWar",
+  "ObjectBounds": {
+    "First": "-1, -10, 0",
+    "Second": "1, 10, 9"
+  },
+  "PreviewTransform": "248C95:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Undamaged Cigarettes"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigaretteCarton_Clean.nif",
+    "Data": "0x04000000030000000000000001000000000000007520943364647300606F69B2AC4C925064647300606F69B2B2A547B064647300606F69B2"
+  },
+  "Value": 50,
+  "Weight": 1.0
+}

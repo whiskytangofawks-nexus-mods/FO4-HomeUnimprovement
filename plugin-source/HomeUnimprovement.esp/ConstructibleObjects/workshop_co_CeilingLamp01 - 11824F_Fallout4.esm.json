@@ -1,0 +1,29 @@
+{
+  "FormKey": "11824F:Fallout4.esm",
+  "EditorID": "workshop_co_CeilingLamp01",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "069085:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "08B945:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

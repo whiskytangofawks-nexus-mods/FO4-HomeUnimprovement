@@ -1,0 +1,12 @@
+{
+  "FormKey": "00003A:HomeUnimprovement.esp",
+  "EditorID": "c_MedicalEquipment",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Medical Equipment"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 3,
+  "ScrapItem": "000030:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}

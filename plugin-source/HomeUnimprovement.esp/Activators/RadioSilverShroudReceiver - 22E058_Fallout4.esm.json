@@ -1,0 +1,38 @@
+{
+  "FormKey": "22E058:Fallout4.esm",
+  "EditorID": "RadioSilverShroudReceiver",
+  "ObjectBounds": {
+    "First": "-16, -11, 0",
+    "Second": "16, 11, 36"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radio"
+  },
+  "Model": {
+    "File": "SetDressing\\Radio\\Radio1.nif",
+    "Data": "0x04000000040000000000000001000000010000002380307664647300B7D70CE15E54EA6C64647300B7D70CE1FAEC361564647300B7D70CE1E405E3F564647300B7D70CE1E9069B5D6267736DC23D6406"
+  },
+  "Keywords": [
+    "0A56F5:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "12722C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [
+    "IsARadio"
+  ],
+  "RadioReceiver": {
+    "SoundModel": "082790:Fallout4.esm",
+    "Frequency": 89.0,
+    "Volume": 0.5
+  }
+}

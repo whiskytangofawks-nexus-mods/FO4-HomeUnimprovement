@@ -1,0 +1,25 @@
+{
+  "FormKey": "059ABA:Fallout4.esm",
+  "EditorID": "CookingPot01",
+  "ObjectBounds": {
+    "First": "-12, -13, 0",
+    "Second": "12, 14, 20"
+  },
+  "PreviewTransform": "0276A6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Cooking Pot"
+  },
+  "Model": {
+    "File": "Props\\KitchenPot.nif",
+    "Data": "0x040000000300000000000000010000000100000097BB269464647300B7D70CE14ED720F764647300B7D70CE1503EF51764647300B7D70CE176968B326267736DAEEF2E19"
+  },
+  "Value": 14,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000031:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

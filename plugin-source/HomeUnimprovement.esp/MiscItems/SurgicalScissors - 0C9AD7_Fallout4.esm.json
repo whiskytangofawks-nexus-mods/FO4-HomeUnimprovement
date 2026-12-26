@@ -1,0 +1,25 @@
+{
+  "FormKey": "0C9AD7:Fallout4.esm",
+  "EditorID": "SurgicalScissors",
+  "ObjectBounds": {
+    "First": "-6, -10, 0",
+    "Second": "7, 12, 0"
+  },
+  "PreviewTransform": "248D49:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Bandage Scissors"
+  },
+  "Model": {
+    "File": "Props\\SurgicalTools\\SurgicalScissors.nif",
+    "Data": "0x04000000040000000000000002000000000000000A20AD0164647300EFA9825ED34CAB6264647300EFA9825ECDA57E8264647300EFA9825E0F2C2A00646473001CDB88C5"
+  },
+  "Value": 3,
+  "Weight": 0.25,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "FormKey": "0053B8:DLCworkshop03.esm",
+  "EditorID": "DLC06_workshop_co_VaultExperimentPhoropterBase",
+  "PickUpSound": "0196B6:Fallout4.esm",
+  "PutDownSound": "0196BD:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB3:Fallout4.esm",
+      "Count": 25
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Use the power of the atom to improve settlers' eyesight."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "0053B6:DLCworkshop03.esm",
+        "ParameterOneNumber": 83907510
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "0053B7:DLCworkshop03.esm",
+        "ParameterOneNumber": 83907511
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "0053B9:DLCworkshop03.esm",
+        "ParameterOneNumber": 83907513
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    }
+  ],
+  "CreatedObject": "0053B6:DLCworkshop03.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "11FBD3:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 20
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "FormKey": "000007:HomeUnimprovement.esp",
+  "EditorID": "WorkshopMenu01Camp",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Campsite"
+  },
+  "Items": [
+    "000005:HomeUnimprovement.esp",
+    "000008:HomeUnimprovement.esp",
+    "00000E:HomeUnimprovement.esp",
+    "00000B:HomeUnimprovement.esp"
+  ]
+}

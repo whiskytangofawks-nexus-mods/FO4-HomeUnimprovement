@@ -1,0 +1,38 @@
+{
+  "FormKey": "1A726F:Fallout4.esm",
+  "EditorID": "workshop_co_DaisyRug",
+  "PickUpSound": "02B016:Fallout4.esm",
+  "PutDownSound": "02B017:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "0A78FE:Fallout4.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "1B4AB1:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

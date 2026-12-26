@@ -1,0 +1,43 @@
+{
+  "FormKey": "000AFD:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_NeonLightLetters01-Blue",
+  "PickUpSound": "0196AF:Fallout4.esm",
+  "PutDownSound": "0196B7:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000AFE:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "Categories": [
+    "000ADB:DLCworkshop01.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 20
+    }
+  ]
+}

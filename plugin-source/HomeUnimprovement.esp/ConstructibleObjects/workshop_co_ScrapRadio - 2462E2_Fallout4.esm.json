@@ -1,0 +1,24 @@
+{
+  "FormKey": "2462E2:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapRadio",
+  "Components": [
+    {
+      "Component": "000025:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "2462E3:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

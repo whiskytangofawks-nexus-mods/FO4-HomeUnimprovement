@@ -1,0 +1,25 @@
+{
+  "FormKey": "0C9ADA:Fallout4.esm",
+  "EditorID": "SurgicalScalpel",
+  "ObjectBounds": {
+    "First": "0, -11, 0",
+    "Second": "0, 11, 0"
+  },
+  "PreviewTransform": "248D49:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Surgical Scalpel"
+  },
+  "Model": {
+    "File": "Props\\SurgicalTools\\SurgicalScalpel.nif",
+    "Data": "0x040000000400000000000000020000000000000057B6A07164647300EFA9825E8EDAA61264647300EFA9825E903373F264647300EFA9825E0F2C2A00646473001CDB88C5"
+  },
+  "Value": 5,
+  "Weight": 0.25,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

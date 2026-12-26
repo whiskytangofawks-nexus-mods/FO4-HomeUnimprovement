@@ -1,0 +1,25 @@
+{
+  "FormKey": "059A7A:Fallout4.esm",
+  "EditorID": "BigPot",
+  "ObjectBounds": {
+    "First": "-18, -22, 0",
+    "Second": "18, 23, 33"
+  },
+  "PreviewTransform": "248888:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Stew Pot"
+  },
+  "Model": {
+    "File": "Props\\Pot_EmptyLarge.nif",
+    "Data": "0x04000000040000000000000002000000000000002ABAE74D64647300B7D70CE1F3D6E12E64647300B7D70CE1ED3F34CE64647300B7D70CE10F2C2A00646473001CDB88C5"
+  },
+  "Value": 18,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "000031:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

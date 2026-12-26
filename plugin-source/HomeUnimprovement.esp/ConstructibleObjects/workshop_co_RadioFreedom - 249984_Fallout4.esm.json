@@ -1,0 +1,38 @@
+{
+  "FormKey": "249984:Fallout4.esm",
+  "EditorID": "workshop_co_RadioFreedom",
+  "Components": [
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Tuned to Radio Freedom."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "03A457:Fallout4.esm",
+        "ParameterOneNumber": 238679,
+        "ParameterTwoRecord": "000258:Fallout4.esm",
+        "ParameterTwoNumber": 600
+      }
+    }
+  ],
+  "CreatedObject": "0C3CF9:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "16AC69:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

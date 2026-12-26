@@ -1,0 +1,22 @@
+{
+  "FormKey": "118F60:Fallout4.esm",
+  "EditorID": "WorkshopMenu01Mechanical",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Power"
+  },
+  "Items": [
+    "05B0C4:Fallout4.esm",
+    "16AC66:Fallout4.esm",
+    "16AC67:Fallout4.esm",
+    "249FEC:Fallout4.esm",
+    "1D2A91:Fallout4.esm",
+    "16AC69:Fallout4.esm",
+    "249E4C:Fallout4.esm",
+    "249FD1:Fallout4.esm",
+    "249FCB:Fallout4.esm",
+    "249FD0:Fallout4.esm",
+    "24A0E3:Fallout4.esm",
+    "1DE915:Fallout4.esm"
+  ]
+}

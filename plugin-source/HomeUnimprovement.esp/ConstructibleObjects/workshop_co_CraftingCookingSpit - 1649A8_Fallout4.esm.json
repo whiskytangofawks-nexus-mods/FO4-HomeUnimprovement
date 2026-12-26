@@ -1,0 +1,50 @@
+{
+  "FormKey": "1649A8:Fallout4.esm",
+  "EditorID": "workshop_co_CraftingCookingSpit",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 6
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 10
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "033FE0:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "058224:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "059B02:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "14FBCD:Fallout4.esm",
+  "WorkbenchKeyword": "12E2C8:Fallout4.esm",
+  "Categories": [
+    "000022:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

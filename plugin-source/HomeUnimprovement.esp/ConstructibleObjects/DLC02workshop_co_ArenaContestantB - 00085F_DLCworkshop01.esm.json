@@ -1,0 +1,42 @@
+{
+  "FormKey": "00085F:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_ArenaContestantB",
+  "PickUpSound": "0196B6:Fallout4.esm",
+  "PutDownSound": "0196BD:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 10
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Settlers assigned to this will be hostile to Blue Team arena contestants, as well as tamed captured creatures."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000804:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442564
+      }
+    }
+  ],
+  "CreatedObject": "00085E:DLCworkshop01.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "0009CE:DLCworkshop01.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

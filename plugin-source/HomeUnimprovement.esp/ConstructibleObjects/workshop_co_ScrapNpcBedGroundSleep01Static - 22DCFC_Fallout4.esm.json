@@ -1,0 +1,27 @@
+{
+  "FormKey": "22DCFC:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapNpcBedGroundSleep01Static",
+  "Components": [
+    {
+      "Component": "060EC8:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0AEC5F:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "020742:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

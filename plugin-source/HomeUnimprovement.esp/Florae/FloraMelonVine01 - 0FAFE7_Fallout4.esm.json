@@ -1,0 +1,102 @@
+{
+  "FormKey": "0FAFE7:Fallout4.esm",
+  "EditorID": "FloraMelonVine01",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DamageHelper",
+            "Object": "23D7D9:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FurnitureBase",
+            "Object": "0E2057:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptStringListProperty",
+            "Name": "FurnitureMarkerNodes",
+            "Data": [
+              "FarmNode01"
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-112, -131, -9",
+    "Second": "97, 103, 19"
+  },
+  "PreviewTransform": "1A03E1:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Melon"
+  },
+  "Model": {
+    "File": "Landscape\\Plants\\MelonVine01.nif",
+    "Data": "0x0400000006000000000000000200000002000000AEE587C1646473008A103AF0778981A2646473008A103AF0058C3C87646473008A103AF0DCE03AE4646473008A103AF0C209EF04646473008A103AF069605442646473008A103AF0361E0E416267736DD28D2CDE104C599B6267736DD28D2CDE"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 100,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Flags": [
+          "Destroy"
+        ],
+        "Model": {
+          "File": "Landscape\\Plants\\MelonVine01Hulk.nif",
+          "Data": "0x0400000003000000000000000100000001000000AEE587C1646473008A103AF0778981A2646473008A103AF069605442646473008A103AF0104C599B6267736DD28D2CDE"
+        }
+      }
+    ]
+  },
+  "Keywords": [
+    "020592:Fallout4.esm",
+    "0A56F5:Fallout4.esm",
+    "1CC46A:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000331:Fallout4.esm",
+      "Value": 1.5
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "0A4702:Fallout4.esm",
+      "Value": 1.5
+    },
+    {
+      "ActorValue": "2233CC:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0xCC4C3300",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Harvest"
+  },
+  "FNAM": "0x0000",
+  "Ingredient": "0FAFEB:Fallout4.esm",
+  "HarvestSound": "223D0C:Fallout4.esm",
+  "Production": {
+    "Spring": 100,
+    "Summer": 100,
+    "Fall": 100,
+    "Winter": 100
+  }
+}

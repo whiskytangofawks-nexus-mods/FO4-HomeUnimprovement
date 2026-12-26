@@ -1,0 +1,35 @@
+{
+  "FormKey": "0F15BF:Fallout4.esm",
+  "EditorID": "PrewarDeskFanOffice01",
+  "ObjectBounds": {
+    "First": "-14, -9, 0",
+    "Second": "14, 9, 32"
+  },
+  "PreviewTransform": "248D44:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Restored Desk Fan"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\PrewarDeskFanOffice01.nif",
+    "Data": "0x04000000040000000000000002000000010000005993015A646473000BD8000280FF0739646473000BD800029E16D2D9646473000BD800020F2C2A00646473001CDB88C5D99864976267736DC23D6406"
+  },
+  "Value": 46,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "ComponentDisplayIndices": [
+    3,
+    3,
+    1,
+    3
+  ]
+}

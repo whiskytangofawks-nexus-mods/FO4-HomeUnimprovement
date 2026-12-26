@@ -1,0 +1,25 @@
+{
+  "FormKey": "173F02:Fallout4.esm",
+  "EditorID": "SmithingToolSaw01",
+  "ObjectBounds": {
+    "First": "-7, -19, 0",
+    "Second": "7, 19, 2"
+  },
+  "PreviewTransform": "248D47:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Saw"
+  },
+  "Model": {
+    "File": "Props\\SmithingTools\\SmithingToolSaw01.nif",
+    "Data": "0x04000000030000000000000001000000010000008D1FE1CF646473001137F3D85473E7AC646473001137F3D84A9A324C646473001137F3D8E058BA546267736D3109678A"
+  },
+  "Value": 3,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

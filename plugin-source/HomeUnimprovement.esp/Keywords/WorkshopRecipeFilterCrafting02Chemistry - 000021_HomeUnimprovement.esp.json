@@ -1,0 +1,10 @@
+{
+  "FormKey": "000021:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCrafting02Chemistry",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chemistry"
+  }
+}

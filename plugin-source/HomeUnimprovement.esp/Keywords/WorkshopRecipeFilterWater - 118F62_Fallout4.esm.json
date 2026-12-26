@@ -1,0 +1,10 @@
+{
+  "FormKey": "118F62:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterWater",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Water"
+  }
+}

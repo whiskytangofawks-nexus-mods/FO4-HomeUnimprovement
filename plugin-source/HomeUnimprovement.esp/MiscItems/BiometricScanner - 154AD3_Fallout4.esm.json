@@ -1,0 +1,23 @@
+{
+  "FormKey": "154AD3:Fallout4.esm",
+  "EditorID": "BiometricScanner",
+  "ObjectBounds": {
+    "First": "-9, -11, 0",
+    "Second": "8, 12, 24"
+  },
+  "PreviewTransform": "23D8E7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Biometric Scanner"
+  },
+  "Model": {
+    "File": "Props\\BioMedicalScanner\\BioMedicalScanner.nif",
+    "Data": "0x04000000040000000000000002000000010000006ABDAAEC64647300C19F7235B3D1AC8F64647300C19F7235AD38796F64647300C19F72354D1A1046646473001CDB88C52C346C436267736DA387FD2B"
+  },
+  "Keywords": [
+    "142406:Fallout4.esm",
+    "14240A:Fallout4.esm"
+  ],
+  "Value": 20,
+  "Weight": 3.0
+}

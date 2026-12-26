@@ -1,0 +1,57 @@
+{
+  "FormKey": "00083C:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_WorkshopCageRadstag",
+  "PickUpSound": "000B04:DLCworkshop01.esm",
+  "PutDownSound": "000B05:DLCworkshop01.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 16
+    },
+    {
+      "Component": "0F742E:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Chance to capture a radstag when powered. Shut off power to release captured creature."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInInterior"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000804:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442564
+      }
+    }
+  ],
+  "CreatedObject": "00082E:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "000802:DLCworkshop01.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

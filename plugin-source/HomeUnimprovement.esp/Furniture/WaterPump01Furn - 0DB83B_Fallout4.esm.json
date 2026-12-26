@@ -1,0 +1,150 @@
+{
+  "FormKey": "0DB83B:Fallout4.esm",
+  "MajorRecordFlagsRaw": 8208,
+  "EditorID": "WaterPump01Furn",
+  "Fallout4MajorRecordFlags": [
+    "0x10",
+    "0x2000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "drinkFromFountainScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FountainStart",
+            "Object": "0B24A3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Tutorial",
+            "Object": "160147:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundFemale",
+            "Object": "0C38EB:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundMale",
+            "Object": "0B24A4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "chockingSoundFemale",
+            "Object": "0C38EC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "chockingSoundMale",
+            "Object": "0B24A5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "drinkingSound",
+            "Object": "0B24A2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "spellOnDrink",
+            "Object": "024FBF:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-37, -37, -30",
+    "Second": "37, 37, 106"
+  },
+  "PreviewTransform": "0F9032:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Manual Water Pump"
+  },
+  "Model": {
+    "File": "SetDressing\\WaterPump\\WaterPump01.nif",
+    "Data": "0x0400000010000000000000000C000000010000002BFE3D7A6464730038973CEAEBF9DA8C6464730038973CEAE1DB05AD646473008FD6549138B703CE646473008FD65491265ED62E646473008FD654910F2C2A00646473001CDB88C575DB5AEF6464730038973CEA0DA280E96464730038973CEA9564317464647300582C55333517E89A6464730038973CEA2BC011A464647300582C5533DA8E9291646473001CDB88C59308AE366464730038973CEAB92277AE646473001CDB88C52BC036CC6464730038973CEA839C30DC6464730038973CEA03C6BA8E6267736D12BDB1C5"
+  },
+  "Destructible": {
+    "Data": {
+      "Health": 100,
+      "DESTCount": 1
+    },
+    "Stages": [
+      {
+        "Model": {
+          "File": "SetDressing\\WaterPump\\WaterPump01Damaged.nif",
+          "Data": "0x0400000004000000000000000200000001000000E1DB05AD646473008FD6549138B703CE646473008FD65491265ED62E646473008FD654910F2C2A00646473001CDB88C503C6BA8E6267736D12BDB1C5"
+        }
+      }
+    ]
+  },
+  "Keywords": [
+    "0A56D8:Fallout4.esm",
+    "0A56F5:Fallout4.esm",
+    "0BA2F6:Fallout4.esm",
+    "0DCDD9:Fallout4.esm",
+    "12F848:Fallout4.esm",
+    "18F691:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "000332:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "2233CC:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "PNAM": "0xCC4C3300",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Pump"
+  },
+  "Flags": [
+    "HasModel"
+  ],
+  "MarkerParameters": [
+    {
+      "Enabled": true,
+      "Offset": "7.906, 70.925, 0",
+      "RotationZ": 180.00006,
+      "EntryTypes": [
+        "Front",
+        "Behind",
+        "Right",
+        "Left",
+        "Other",
+        "0x20",
+        "0x40",
+        "0x80"
+      ],
+      "Unknown": "0xFFFFFF"
+    }
+  ],
+  "WBDTDataTypeState": [
+    "Break0"
+  ],
+  "MajorFlags": [
+    "0x10",
+    "0x2000"
+  ]
+}

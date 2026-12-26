@@ -1,0 +1,48 @@
+{
+  "FormKey": "163A12:Fallout4.esm",
+  "MajorRecordFlagsRaw": 2048,
+  "EditorID": "GiddyupButtercup",
+  "Fallout4MajorRecordFlags": [
+    "InitiallyDisabled"
+  ],
+  "ObjectBounds": {
+    "First": "-11, -30, 0",
+    "Second": "11, 38, 62"
+  },
+  "PreviewTransform": "2056EF:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Giddyup Buttercup"
+  },
+  "Model": {
+    "File": "Props\\GiddyupButtercup\\buttercup.nif",
+    "Data": "0x040000000400000000000000020000000200000060F74420646473006DBE736FB99B4243646473006DBE736FA77297A3646473006DBE736FCE353C09646473001CDB88C5E59489C66267736DFFB499E1A35E398D6267736DFFB499E1"
+  },
+  "Value": 177,
+  "Weight": 10.0,
+  "Components": [
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FABC:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 4
+    }
+  ],
+  "MajorFlags": [
+    "0x800"
+  ]
+}

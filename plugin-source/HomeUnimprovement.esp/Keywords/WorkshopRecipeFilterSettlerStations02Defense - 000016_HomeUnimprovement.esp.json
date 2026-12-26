@@ -1,0 +1,10 @@
+{
+  "FormKey": "000016:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterSettlerStations02Defense",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Guard Posts"
+  }
+}

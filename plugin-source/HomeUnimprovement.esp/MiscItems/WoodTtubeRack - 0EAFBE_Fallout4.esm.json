@@ -1,0 +1,28 @@
+{
+  "FormKey": "0EAFBE:Fallout4.esm",
+  "EditorID": "WoodTtubeRack",
+  "ObjectBounds": {
+    "First": "-5, -15, 0",
+    "Second": "5, 15, 23"
+  },
+  "PreviewTransform": "23D8E7:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Test Tube Rack"
+  },
+  "Model": {
+    "File": "Props\\Lab\\TTubeRack.nif",
+    "Data": "0x04000000030000000000000001000000000000009CAF608864647300B810976C45C366EB64647300B810976C5B2AB30B64647300B810976C"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 1,
+  "Weight": 1.0,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "11DA0F:Fallout4.esm",
+  "EditorID": "Blowtorch",
+  "ObjectBounds": {
+    "First": "-6, -13, 0",
+    "Second": "7, 13, 27"
+  },
+  "PreviewTransform": "23A958:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Blowtorch"
+  },
+  "Model": {
+    "File": "Props\\BlowTorch.nif",
+    "Data": "0x04000000040000000000000002000000010000008B44C31F64647300B7D70CE15228C57C64647300B7D70CE14CC1109C64647300B7D70CE10F2C2A00646473001CDB88C5C9D1D3AB6267736DAEEF2E19"
+  },
+  "Value": 15,
+  "Weight": 3.0
+}

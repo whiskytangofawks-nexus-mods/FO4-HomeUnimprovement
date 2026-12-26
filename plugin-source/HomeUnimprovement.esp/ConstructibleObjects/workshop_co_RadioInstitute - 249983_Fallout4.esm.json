@@ -1,0 +1,24 @@
+{
+  "FormKey": "249983:Fallout4.esm",
+  "EditorID": "workshop_co_RadioInstitute",
+  "Components": [
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Tuned to Classical Radio."
+  },
+  "CreatedObject": "14507B:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "16AC69:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

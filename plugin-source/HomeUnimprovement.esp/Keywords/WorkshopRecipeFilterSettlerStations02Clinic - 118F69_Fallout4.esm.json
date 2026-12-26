@@ -1,0 +1,10 @@
+{
+  "FormKey": "118F69:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterSettlerStations02Clinic",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Clinic"
+  }
+}

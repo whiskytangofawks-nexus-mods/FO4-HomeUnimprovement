@@ -1,0 +1,54 @@
+{
+  "FormKey": "12E2C9:Fallout4.esm",
+  "EditorID": "workshop_co_CraftingCookingFire",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "05A0C4:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "058224:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "000031:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "059B11:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "059B02:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "2476B7:Fallout4.esm",
+  "WorkbenchKeyword": "12E2C8:Fallout4.esm",
+  "Categories": [
+    "000022:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

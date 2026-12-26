@@ -1,0 +1,38 @@
+{
+  "FormKey": "000CBC:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_CatBowl01",
+  "PickUpSound": "0196B2:Fallout4.esm",
+  "PutDownSound": "0196BC:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB7:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442562
+      }
+    }
+  ],
+  "CreatedObject": "000CBB:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "1B4ACC:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

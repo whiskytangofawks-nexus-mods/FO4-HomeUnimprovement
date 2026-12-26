@@ -1,0 +1,25 @@
+{
+  "FormKey": "0EC8B6:Fallout4.esm",
+  "EditorID": "Beaker_Stand",
+  "ObjectBounds": {
+    "First": "-16, -13, 0",
+    "Second": "11, 15, 20"
+  },
+  "PreviewTransform": "248885:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Beaker Stand"
+  },
+  "Model": {
+    "File": "Props\\Lab\\BunsenBurner_Stand.nif",
+    "Data": "0x04000000040000000000000002000000000000004B7D702C64647300B810976C9211764F64647300B810976C8CF8A3AF64647300B810976CB92277AE646473001CDB88C5"
+  },
+  "Value": 4,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

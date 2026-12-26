@@ -1,0 +1,27 @@
+{
+  "FormKey": "1A0B12:Fallout4.esm",
+  "EditorID": "SmithingToolHammer01B",
+  "ObjectBounds": {
+    "First": "-3, -10, 0",
+    "Second": "3, 8, 2"
+  },
+  "PreviewTransform": "248D46:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Masonry Hammer"
+  },
+  "Model": {
+    "File": "Props\\SmithingTools\\SmithingToolHammer01B.nif",
+    "Data": "0x0400000003000000000000000100000001000000DA33E475646473001137F3D8035FE216646473001137F3D81DB637F6646473001137F3D8C248A92E6267736D3109678A"
+  },
+  "PickUpSound": "034927:Fallout4.esm",
+  "PutDownSound": "034926:Fallout4.esm",
+  "Value": 3,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

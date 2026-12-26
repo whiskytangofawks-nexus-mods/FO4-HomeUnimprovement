@@ -1,0 +1,10 @@
+{
+  "FormKey": "16AC66:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterMechanical02Generators",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Generators"
+  }
+}

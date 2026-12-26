@@ -1,0 +1,25 @@
+{
+  "FormKey": "03D3A5:Fallout4.esm",
+  "EditorID": "PlayerHouse_Ruin_PotsFryingPan01",
+  "ObjectBounds": {
+    "First": "-9, -23, 0",
+    "Second": "9, 9, 4"
+  },
+  "PreviewTransform": "23B83E:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Frying Pan"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_PotsFryingPan01.nif",
+    "Data": "0x04000000040000000000000002000000010000000FD9D6E664647300EA8E6499D6B5D08564647300EA8E6499C85C056564647300EA8E6499CDE992D8646473001CDB88C5E20DC1556267736DD5B613D1"
+  },
+  "Value": 8,
+  "Weight": 1.0,
+  "Components": [
+    {
+      "Component": "000031:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "FormKey": "04D1F3:Fallout4.esm",
+  "EditorID": "Hammer01",
+  "ObjectBounds": {
+    "First": "-4, -15, 0",
+    "Second": "5, 15, 2"
+  },
+  "PreviewTransform": "248D5A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ball-Peen Hammer"
+  },
+  "Model": {
+    "File": "Props\\Garage\\HammerGarage01.nif",
+    "Data": "0x04000000040000000000000002000000010000003417B9F7646473008ED54B8BED7BBF94646473008ED54B8BF3926A74646473008ED54B8BD000F877646473001CDB88C506ECE5DB6267736DEB572E60"
+  },
+  "PickUpSound": "034927:Fallout4.esm",
+  "PutDownSound": "034926:Fallout4.esm",
+  "Value": 3,
+  "Weight": 1.5,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "FormKey": "000ADE:DLCworkshop01.esm",
+  "EditorID": "workshop_co_WorkshopFancyWallLight02",
+  "PickUpSound": "0196AF:Fallout4.esm",
+  "PutDownSound": "0196B7:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000803:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442563
+      }
+    }
+  ],
+  "CreatedObject": "000AE0:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "MenuArtObject": "000AE1:DLCworkshop01.esm",
+  "Categories": [
+    "1D2A91:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 75
+    }
+  ]
+}

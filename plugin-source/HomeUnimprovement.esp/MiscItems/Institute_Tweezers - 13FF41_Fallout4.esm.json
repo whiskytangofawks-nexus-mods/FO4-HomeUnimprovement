@@ -1,0 +1,25 @@
+{
+  "FormKey": "13FF41:Fallout4.esm",
+  "EditorID": "Institute_Tweezers",
+  "ObjectBounds": {
+    "First": "-3, -9, -2",
+    "Second": "3, 10, 2"
+  },
+  "PreviewTransform": "06AAC0:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tweezers"
+  },
+  "Model": {
+    "File": "Props\\Institute\\Institute_Tweezer.nif",
+    "Data": "0x04000000040000000000000002000000010000005C6C305C64647300E4C340618500363F64647300E4C340619BE9E3DF64647300E4C34061F38E12C4646473001CDB88C5480FDDD56267736D991AD0C3"
+  },
+  "Value": 8,
+  "Weight": 0.2,
+  "Components": [
+    {
+      "Component": "00003A:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

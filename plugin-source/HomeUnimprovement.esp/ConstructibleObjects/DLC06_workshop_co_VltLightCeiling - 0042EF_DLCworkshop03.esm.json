@@ -1,0 +1,50 @@
+{
+  "FormKey": "0042EF:DLCworkshop03.esm",
+  "EditorID": "DLC06_workshop_co_VltLightCeiling",
+  "PickUpSound": "0196AF:Fallout4.esm",
+  "PutDownSound": "0196B7:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetInCell",
+        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
+        "ParameterOneNumber": 83889969
+      }
+    }
+  ],
+  "CreatedObject": "0042F7:DLCworkshop03.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "Categories": [
+    "1D2A91:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 520
+    }
+  ]
+}

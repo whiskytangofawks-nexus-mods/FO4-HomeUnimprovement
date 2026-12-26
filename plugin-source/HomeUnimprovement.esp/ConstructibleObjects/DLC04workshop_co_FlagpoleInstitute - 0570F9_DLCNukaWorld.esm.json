@@ -1,0 +1,46 @@
+{
+  "FormKey": "0570F9:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_FlagpoleInstitute",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInFaction",
+        "ParameterOneRecord": "05E558:Fallout4.esm",
+        "ParameterOneNumber": 386392
+      }
+    }
+  ],
+  "CreatedObject": "1824DF:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "MenuArtObject": "057100:DLCNukaWorld.esm",
+  "Categories": [
+    "000806:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 600
+    }
+  ]
+}

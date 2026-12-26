@@ -1,0 +1,10 @@
+{
+  "FormKey": "16AC67:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterResourceMechanical02Wiring",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Wiring"
+  }
+}

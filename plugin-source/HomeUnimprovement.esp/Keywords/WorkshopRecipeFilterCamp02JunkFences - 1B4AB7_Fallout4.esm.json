@@ -1,0 +1,10 @@
+{
+  "FormKey": "1B4AB7:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterCamp02JunkFences",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Junk Fence"
+  }
+}

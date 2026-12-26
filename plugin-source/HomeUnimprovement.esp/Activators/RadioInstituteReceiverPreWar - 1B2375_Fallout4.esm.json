@@ -1,0 +1,38 @@
+{
+  "FormKey": "1B2375:Fallout4.esm",
+  "EditorID": "RadioInstituteReceiverPreWar",
+  "ObjectBounds": {
+    "First": "-16, -11, 0",
+    "Second": "16, 9, 21"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radio"
+  },
+  "Model": {
+    "File": "SetDressing\\Radio\\RadioPrewar.nif",
+    "Data": "0x040000000500000000000000020000000100000074BFA32564647300B7D70CE1096B793F64647300B7D70CE1ADD3A54664647300B7D70CE1B33A70A664647300B7D70CE1E405E3F564647300B7D70CE1E88561B96267736DC23D6406"
+  },
+  "Keywords": [
+    "0A56F5:Fallout4.esm"
+  ],
+  "Properties": [
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "12722C:Fallout4.esm",
+      "Value": 1.0
+    }
+  ],
+  "MarkerColor": "#00CC4C33",
+  "Flags": [
+    "IsARadio"
+  ],
+  "RadioReceiver": {
+    "Frequency": 91.0,
+    "Volume": 1.0,
+    "StartsActive": true
+  }
+}

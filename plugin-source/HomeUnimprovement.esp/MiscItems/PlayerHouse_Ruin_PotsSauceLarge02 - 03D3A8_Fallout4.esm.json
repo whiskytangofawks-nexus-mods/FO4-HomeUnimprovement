@@ -1,0 +1,25 @@
+{
+  "FormKey": "03D3A8:Fallout4.esm",
+  "EditorID": "PlayerHouse_Ruin_PotsSauceLarge02",
+  "ObjectBounds": {
+    "First": "-7, -18, 0",
+    "Second": "7, 7, 10"
+  },
+  "PreviewTransform": "0276A8:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Covered Sauce Pan"
+  },
+  "Model": {
+    "File": "SetDressing\\PlayerHouse_Ruin\\PlayerHouse_Ruin_PotsSauceLarge02.nif",
+    "Data": "0x04000000040000000000000002000000010000000FD9D6E664647300EA8E6499D6B5D08564647300EA8E6499C85C056564647300EA8E6499CDE992D8646473001CDB88C5E20DC1556267736DD5B613D1"
+  },
+  "Value": 10,
+  "Weight": 1.5,
+  "Components": [
+    {
+      "Component": "000031:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

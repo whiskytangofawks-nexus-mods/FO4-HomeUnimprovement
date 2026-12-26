@@ -1,0 +1,12 @@
+{
+  "FormKey": "000033:HomeUnimprovement.esp",
+  "EditorID": "c_ChemistrySet",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Chemistry Equipment"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 3,
+  "ScrapItem": "000032:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}

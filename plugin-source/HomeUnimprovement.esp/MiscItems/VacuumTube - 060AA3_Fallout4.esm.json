@@ -1,0 +1,19 @@
+{
+  "FormKey": "060AA3:Fallout4.esm",
+  "EditorID": "VacuumTube",
+  "ObjectBounds": {
+    "First": "-2, -2, -7",
+    "Second": "2, 2, 7"
+  },
+  "PreviewTransform": "248D83:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vacuum Tube"
+  },
+  "Model": {
+    "File": "Props\\VacuumTube01.nif",
+    "Data": "0x04000000090000000000000005000000010000007EAEA94164647300BE643C4CDA16753864647300BE643C4CDFB3340F64647300B7D70CE106DF326C64647300B7D70CE11836E78C64647300B7D70CE1CDE992D8646473001CDB88C560477CA164647300BE643C4C6A1350BD64647300BE643C4C9ADEFF7E646473001CDB88C536C632246267736DAEEF2E19"
+  },
+  "Value": 8,
+  "Weight": 0.25
+}

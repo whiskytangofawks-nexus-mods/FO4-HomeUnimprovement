@@ -1,0 +1,37 @@
+{
+  "FormKey": "0512F4:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapHouses",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "0731A3:Fallout4.esm",
+      "Count": 20
+    },
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 15
+    },
+    {
+      "Component": "106D98:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "106D99:Fallout4.esm",
+      "Count": 15
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "0512E9:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "FormKey": "12FAB4:Fallout4.esm",
+  "EditorID": "WorkshopWireIcon",
+  "ObjectBounds": {
+    "First": "-76, -76, -48",
+    "Second": "76, 76, 48"
+  },
+  "PreviewTransform": "12FAB5:Fallout4.esm",
+  "Keywords": [
+    "12FAB6:Fallout4.esm",
+    "16AC68:Fallout4.esm",
+    "16AC67:Fallout4.esm"
+  ],
+  "Model": {
+    "File": "Interface\\Workshop\\WorkshopWireIcon01.nif",
+    "Data": "0x0400000002000000000000000100000001000000BF79ECA764647300BE643C4CBD95063A64647300BE643C4CA1DF327E6267736D1B021E7D"
+  },
+  "Type": "MagicCasting"
+}

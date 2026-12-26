@@ -1,0 +1,10 @@
+{
+  "FormKey": "00000E:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCamp02Tents",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tents"
+  }
+}

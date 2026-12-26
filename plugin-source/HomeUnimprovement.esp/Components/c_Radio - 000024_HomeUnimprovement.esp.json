@@ -1,0 +1,12 @@
+{
+  "FormKey": "000024:HomeUnimprovement.esp",
+  "EditorID": "c_Radio",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Radio"
+  },
+  "CraftingSound": "17FEA3:Fallout4.esm",
+  "AutoCalcValue": 34,
+  "ScrapItem": "000025:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}

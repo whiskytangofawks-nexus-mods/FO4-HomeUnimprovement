@@ -1,0 +1,51 @@
+{
+  "FormKey": "16A387:Fallout4.esm",
+  "EditorID": "workshop_co_Terminal",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 2
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Access additional functionality on connected objects."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetKeywordDataForCurrentLocation",
+        "ParameterOneRecord": "0581C5:Fallout4.esm",
+        "ParameterOneNumber": 360901
+      }
+    }
+  ],
+  "CreatedObject": "0CEA77:Fallout4.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "MenuArtObject": "2316B0:Fallout4.esm",
+  "Categories": [
+    "11FBD3:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

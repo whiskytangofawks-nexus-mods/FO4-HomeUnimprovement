@@ -1,0 +1,19 @@
+{
+  "FormKey": "1AAD69:Fallout4.esm",
+  "EditorID": "MakeshiftBattery01",
+  "ObjectBounds": {
+    "First": "-11, -11, 0",
+    "Second": "11, 11, 24"
+  },
+  "PreviewTransform": "0276A6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Makeshift Battery"
+  },
+  "Model": {
+    "File": "Props\\MakeshiftBattery\\MakeshiftBattery01.nif",
+    "Data": "0x040000000300000000000000010000000100000012BDD3BB64647300DF481D57CBD1D5D864647300DF481D57D538003864647300DF481D57F71C3AF76267736DB3C7BFF4"
+  },
+  "Value": 42,
+  "Weight": 6.0
+}

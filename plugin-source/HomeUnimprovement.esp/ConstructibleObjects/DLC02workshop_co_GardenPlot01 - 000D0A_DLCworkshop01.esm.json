@@ -1,0 +1,29 @@
+{
+  "FormKey": "000D0A:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_GardenPlot01",
+  "PickUpSound": "02B012:Fallout4.esm",
+  "PutDownSound": "02B013:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "05A0C7:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "118F64:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

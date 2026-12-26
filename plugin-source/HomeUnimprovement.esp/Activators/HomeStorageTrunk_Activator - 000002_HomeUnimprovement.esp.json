@@ -1,0 +1,38 @@
+{
+  "FormKey": "000002:HomeUnimprovement.esp",
+  "EditorID": "HomeStorageTrunk_Activator",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "PSCActivateLinkedContainer",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "MasterContainer",
+            "Object": "000001:HomeUnimprovement.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-45, 28, 0",
+    "Second": "45, 26, 54"
+  },
+  "PreviewTransform": "2381C1:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Shared Settlement Dropbox"
+  },
+  "Model": {
+    "File": "SetDressing\\SteamerTrunk\\SteamerTrunk.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivationSound": "1AE684:Fallout4.esm",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Open"
+  },
+  "Flags": []
+}

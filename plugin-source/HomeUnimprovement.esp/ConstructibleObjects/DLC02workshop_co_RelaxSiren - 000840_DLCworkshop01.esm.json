@@ -1,0 +1,53 @@
+{
+  "FormKey": "000840:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_RelaxSiren",
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 12
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Calls nearby settlers to relax when turned on."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000804:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442564
+      }
+    }
+  ],
+  "CreatedObject": "00083F:DLCworkshop01.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "0009CF:DLCworkshop01.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 60
+    }
+  ]
+}

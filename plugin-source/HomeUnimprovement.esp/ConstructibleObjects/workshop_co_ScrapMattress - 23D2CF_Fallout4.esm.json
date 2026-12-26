@@ -1,0 +1,32 @@
+{
+  "FormKey": "23D2CF:Fallout4.esm",
+  "EditorID": "workshop_co_ScrapMattress",
+  "Components": [
+    {
+      "Component": "060EC8:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0731A4:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "0AEC5F:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "23D2CE:Fallout4.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

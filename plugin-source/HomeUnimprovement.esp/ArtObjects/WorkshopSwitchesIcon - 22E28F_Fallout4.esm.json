@@ -1,0 +1,15 @@
+{
+  "FormKey": "22E28F:Fallout4.esm",
+  "EditorID": "WorkshopSwitchesIcon",
+  "ObjectBounds": {
+    "First": "-11, -15, -11",
+    "Second": "11, 15, 11"
+  },
+  "PreviewTransform": "22E2A2:Fallout4.esm",
+  "Keywords": [],
+  "Model": {
+    "File": "Interface\\Workshop\\Icon_Switches.nif",
+    "Data": "0x040000000300000000000000010000000100000028999BCC64647300042E22C6F1F59DAF64647300042E22C6EF1C484F64647300042E22C6544F643C6267736D5FE1BCA3"
+  },
+  "Type": "MagicCasting"
+}

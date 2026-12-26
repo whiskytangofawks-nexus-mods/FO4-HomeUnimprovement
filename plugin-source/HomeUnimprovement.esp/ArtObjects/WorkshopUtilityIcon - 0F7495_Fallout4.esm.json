@@ -1,0 +1,20 @@
+{
+  "FormKey": "0F7495:Fallout4.esm",
+  "EditorID": "WorkshopUtilityIcon",
+  "FormVersion": 126,
+  "ObjectBounds": {
+    "First": "-2, -12, -11",
+    "Second": "1, 14, 13"
+  },
+  "PreviewTransform": "0F7F19:Fallout4.esm",
+  "Keywords": [
+    "0F7494:Fallout4.esm",
+    "12E2C7:Fallout4.esm",
+    "000023:HomeUnimprovement.esp"
+  ],
+  "Model": {
+    "File": "Interface\\Workshop\\Icon_Utilities.nif",
+    "Data": "0x030000000600000000000000020000003417B9F7646473008ED54B8BED7BBF94646473008ED54B8BA24C0661646473008ED54B8B7B200002646473008ED54B8B65C9D5E2646473008ED54B8BF3926A74646473008ED54B8B"
+  },
+  "Type": "MagicCasting"
+}

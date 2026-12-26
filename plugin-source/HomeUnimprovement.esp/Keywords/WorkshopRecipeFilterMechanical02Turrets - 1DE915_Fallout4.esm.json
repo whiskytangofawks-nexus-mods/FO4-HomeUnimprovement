@@ -1,0 +1,10 @@
+{
+  "FormKey": "1DE915:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterMechanical02Turrets",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Turrets"
+  }
+}

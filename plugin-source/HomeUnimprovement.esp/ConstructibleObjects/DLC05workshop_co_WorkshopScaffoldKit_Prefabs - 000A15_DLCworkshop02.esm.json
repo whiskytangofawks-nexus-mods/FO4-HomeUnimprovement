@@ -1,0 +1,42 @@
+{
+  "FormKey": "000A15:DLCworkshop02.esm",
+  "EditorID": "DLC05workshop_co_WorkshopScaffoldKit_Prefabs",
+  "PickUpSound": "000DFE:DLCworkshop02.esm",
+  "PutDownSound": "000DFF:DLCworkshop02.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 8
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 20
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "0009F3:DLCworkshop02.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249FA8:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

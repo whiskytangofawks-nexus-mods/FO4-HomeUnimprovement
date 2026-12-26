@@ -1,0 +1,10 @@
+{
+  "FormKey": "118F64:Fallout4.esm",
+  "EditorID": "WorkshopRecipeFilterSettlerStations02Misc",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Miscellaneous"
+  }
+}

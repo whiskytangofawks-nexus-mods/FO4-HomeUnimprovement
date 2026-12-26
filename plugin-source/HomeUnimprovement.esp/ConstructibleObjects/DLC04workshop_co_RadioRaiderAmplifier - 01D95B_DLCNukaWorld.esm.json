@@ -1,0 +1,59 @@
+{
+  "FormKey": "01D95B:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_RadioRaiderAmplifier",
+  "Components": [
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Tuned to Raider Radio. Makes outpost happier. Requires a Nuka-World Radio Transmitter."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "00CCC1:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100715713
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "015AA0:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100752032
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0277D0:DLCNukaWorld.esm",
+        "ParameterOneNumber": 100825040
+      }
+    }
+  ],
+  "CreatedObject": "01D95A:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "24A00C:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

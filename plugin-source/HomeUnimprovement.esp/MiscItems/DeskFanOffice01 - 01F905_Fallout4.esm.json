@@ -1,0 +1,46 @@
+{
+  "FormKey": "01F905:Fallout4.esm",
+  "EditorID": "DeskFanOffice01",
+  "ObjectBounds": {
+    "First": "-14, -9, 0",
+    "Second": "14, 9, 32"
+  },
+  "PreviewTransform": "0276A6:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Desk Fan"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\DeskFanOffice01.nif",
+    "Data": "0x0400000004000000000000000200000001000000DE3941F3646473000BD8000207554790646473000BD8000219BC9270646473000BD80002CDE992D8646473001CDB88C56A7D435D6267736DC23D6406"
+  },
+  "Keywords": [
+    "0A729B:Fallout4.esm",
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 22,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "ComponentDisplayIndices": [
+    3,
+    1,
+    3
+  ]
+}

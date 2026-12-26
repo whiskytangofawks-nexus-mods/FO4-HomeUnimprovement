@@ -1,0 +1,12 @@
+{
+  "FormKey": "00002F:HomeUnimprovement.esp",
+  "EditorID": "c_Tools",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tools"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 3,
+  "ScrapItem": "000030:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}

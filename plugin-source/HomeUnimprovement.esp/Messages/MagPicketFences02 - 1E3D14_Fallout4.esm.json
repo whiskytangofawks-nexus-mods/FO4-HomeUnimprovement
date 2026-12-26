@@ -1,0 +1,10 @@
+{
+  "FormKey": "1E3D14:Fallout4.esm",
+  "EditorID": "MagPicketFences02",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You've collected an issue of Picket Fences!\r\n\r\nYou are now able to build Magazine Racks at settlement workshops."
+  },
+  "DisplayTime": 3,
+  "Swf": "Components\\Magazine perks\\MP_Picket Fences.swf"
+}

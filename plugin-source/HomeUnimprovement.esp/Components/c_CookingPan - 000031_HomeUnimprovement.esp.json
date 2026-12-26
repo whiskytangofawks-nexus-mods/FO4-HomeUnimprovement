@@ -1,0 +1,12 @@
+{
+  "FormKey": "000031:HomeUnimprovement.esp",
+  "EditorID": "c_CookingPan",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pots and Pans"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 3,
+  "ScrapItem": "000032:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}

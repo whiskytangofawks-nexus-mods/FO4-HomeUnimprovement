@@ -1,0 +1,39 @@
+{
+  "FormKey": "000C9E:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_WorkshopConcreteWallAngledDoorway01",
+  "PickUpSound": "000BC7:DLCworkshop01.esm",
+  "PutDownSound": "000BC8:DLCworkshop01.esm",
+  "Components": [
+    {
+      "Component": "05A0C4:Fallout4.esm",
+      "Count": 6
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "000C6F:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "249F2B:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 16
+    }
+  ]
+}

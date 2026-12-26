@@ -1,0 +1,27 @@
+{
+  "FormKey": "1A4AB0:Fallout4.esm",
+  "EditorID": "Hammer01_PreWar",
+  "ObjectBounds": {
+    "First": "-4, -15, 0",
+    "Second": "5, 15, 2"
+  },
+  "PreviewTransform": "248D5A:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Hammer"
+  },
+  "Model": {
+    "File": "Props\\Garage\\HammerGarage01_Prewar.nif",
+    "Data": "0x0400000004000000000000000200000001000000CF337F77646473008ED54B8B165F7914646473008ED54B8B08B6ACF4646473008ED54B8BCDE992D8646473001CDB88C517D090046267736D7FCBF769"
+  },
+  "PickUpSound": "034927:Fallout4.esm",
+  "PutDownSound": "034926:Fallout4.esm",
+  "Value": 5,
+  "Weight": 1.5,
+  "Components": [
+    {
+      "Component": "00002F:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

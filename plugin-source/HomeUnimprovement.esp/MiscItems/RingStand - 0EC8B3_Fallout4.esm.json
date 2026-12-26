@@ -1,0 +1,28 @@
+{
+  "FormKey": "0EC8B3:Fallout4.esm",
+  "EditorID": "RingStand",
+  "ObjectBounds": {
+    "First": "-15, -17, 0",
+    "Second": "14, 8, 90"
+  },
+  "PreviewTransform": "2167E5:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Ring Stand"
+  },
+  "Model": {
+    "File": "Props\\Lab\\RingStand.nif",
+    "Data": "0x0400000004000000000000000200000000000000516E5A4C64647300B810976C88025C2F64647300B810976C96EB89CF64647300B810976CCDE992D8646473001CDB88C5"
+  },
+  "Keywords": [
+    "0E9447:Fallout4.esm"
+  ],
+  "Value": 2,
+  "Weight": 3.0,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}

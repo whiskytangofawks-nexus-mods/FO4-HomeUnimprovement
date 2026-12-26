@@ -1,0 +1,10 @@
+{
+  "FormKey": "000806:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterDecoration02Flags",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Flags"
+  }
+}

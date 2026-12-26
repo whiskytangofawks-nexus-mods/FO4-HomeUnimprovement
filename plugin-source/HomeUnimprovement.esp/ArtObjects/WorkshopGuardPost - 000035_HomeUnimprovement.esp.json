@@ -1,0 +1,17 @@
+{
+  "FormKey": "000035:HomeUnimprovement.esp",
+  "EditorID": "WorkshopGuardPost",
+  "ObjectBounds": {
+    "First": "-12, -13, 3",
+    "Second": "13, 14, 9"
+  },
+  "PreviewTransform": "000D34:DLCworkshop01.esm",
+  "Keywords": [
+    "000018:HomeUnimprovement.esp"
+  ],
+  "Model": {
+    "File": "SetDressing\\Workshop\\Safety\\GuardPost01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Type": "MagicCasting"
+}

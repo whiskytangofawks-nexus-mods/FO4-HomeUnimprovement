@@ -1,0 +1,18 @@
+{
+  "FormKey": "057107:DLCNukaWorld.esm",
+  "EditorID": "DLC04_WorkshopFlag_USA",
+  "ObjectBounds": {
+    "First": "-96, -15, -54",
+    "Second": "95, 0, 50"
+  },
+  "PreviewTransform": "0B102E:Fallout4.esm",
+  "Keywords": [
+    "000806:HomeUnimprovement.esp"
+  ],
+  "Model": {
+    "File": "SetDressing\\Minutemen\\FlagWallMinutemen01.nif",
+    "Data": "0x040000000300000000000000010000000200000014EE8593646473000BD80002CD8283F0646473000BD80002D36B5610646473000BD80002A4D9130A6267736DC23D6406056C301F6267736DD550C98A",
+    "MaterialSwap": "057109:DLCNukaWorld.esm"
+  },
+  "Type": "MagicCasting"
+}

@@ -1,0 +1,10 @@
+{
+  "FormKey": "000005:HomeUnimprovement.esp",
+  "EditorID": "WorkshopRecipeFilterCamp",
+  "Color": "#00FFFFFF",
+  "Type": "RecipeFilter",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Campsite"
+  }
+}

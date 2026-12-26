@@ -1,0 +1,32 @@
+{
+  "FormKey": "000912:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_StringofLights",
+  "PickUpSound": "0196AF:Fallout4.esm",
+  "PutDownSound": "0196B7:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "05A0D3:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000917:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0CA:Fallout4.esm",
+  "MenuArtObject": "00090E:DLCworkshop01.esm",
+  "Categories": [
+    "1D2A91:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 75
+    }
+  ]
+}

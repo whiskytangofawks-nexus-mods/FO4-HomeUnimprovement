@@ -1,0 +1,19 @@
+{
+  "FormKey": "0E3770:Fallout4.esm",
+  "EditorID": "CigarettePack_PreWar",
+  "ObjectBounds": {
+    "First": "-2, -1, 0",
+    "Second": "2, 1, 10"
+  },
+  "PreviewTransform": "248C96:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Preserved Cigarette Pack"
+  },
+  "Model": {
+    "File": "Props\\Cigar\\CigarettePack_Clean.nif",
+    "Data": "0x04000000030000000000000001000000000000004583BD0564647300606F69B29CEFBB6664647300606F69B282066E8664647300606F69B2"
+  },
+  "Value": 12,
+  "Weight": 0.1
+}

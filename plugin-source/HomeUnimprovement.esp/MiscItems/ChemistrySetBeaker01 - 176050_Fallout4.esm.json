@@ -1,0 +1,25 @@
+{
+  "FormKey": "176050:Fallout4.esm",
+  "EditorID": "ChemistrySetBeaker01",
+  "ObjectBounds": {
+    "First": "-3, -3, 0",
+    "Second": "3, 3, 17"
+  },
+  "PreviewTransform": "248C94:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Graduated Cylinder"
+  },
+  "Model": {
+    "File": "Props\\ChemistrySet\\ChemistrySetBeaker01.nif",
+    "Data": "0x0400000004000000000000000200000001000000CD1FAB9A64647300C59690921473ADF964647300C5969092D3F67E7A64647300C59690920F2C2A00646473001CDB88C543A027AD6267656D76804C6E"
+  },
+  "Value": 1,
+  "Weight": 0.5,
+  "Components": [
+    {
+      "Component": "000033:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ]
+}
