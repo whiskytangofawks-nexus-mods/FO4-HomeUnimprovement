@@ -1,0 +1,33 @@
+{
+  "FormKey": "04D88D:Fallout4.esm",
+  "VersionControl": 79108,
+  "EditorID": "LocalLeader01",
+  "Version2": 2,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Local Leader"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "As the ruler everyone turns to, you can build Recruitment beacons and settler workstations at your workshop settlements"
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetBaseValue",
+        "ParameterOneRecord": "0002C5:Fallout4.esm",
+        "ParameterOneNumber": 709
+      }
+    }
+  ],
+  "NumRanks": 3,
+  "Playable": true,
+  "Sound": "211CAA:Fallout4.esm",
+  "NextPerk": "1D2468:Fallout4.esm"
+}

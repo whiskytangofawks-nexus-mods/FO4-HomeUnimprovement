@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Home Unimprovement</moduleName>
+	<requiredInstallFiles>
+		<file source="HomeUnimprovement.esp" destination="HomeUnimprovement.esp"/>
+		<folder source="MCM" destination="MCM"/>
+		<folder source="Scripts" destination="Scripts"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Patches">
+			<optionalFileGroups order="Explicit">
+				<group name="Patches" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Atomic Radio">
+							<description>The radio is built from a radio, and sits with the other radios. Needs AtomicRadio.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - AtomicRadio.esp" destination="HomeUnimprovement - AtomicRadio.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="AtomicRadio.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Handmade Turrets">
+							<description>An improvised turret takes a pipe gun's barrel and receiver, ammo, a motor and a biometric scanner, and Gun Nut by its mark. The pre-war turrets are off the menu, unless you turn the game's build menu back on. For version 1.0.3 of Handmade Turrets, the ESL one. Needs ruined_handmadeturrets.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - RuinedHandmadeTurrets.esp" destination="HomeUnimprovement - RuinedHandmadeTurrets.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="ruined_handmadeturrets.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Ketaro's World">
+							<description>Cigarette packs give no materials when scrapped, and the coffee cup stand is off the menu, unless you turn the game's build menu back on. Needs Ketaros_World.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - KetarosWorld.esp" destination="HomeUnimprovement - KetarosWorld.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="Ketaros_World.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Salvage Beacons">
+							<description>A beacon and its station each take a radio, and need Taking Independence and Local Leader 2. The salvager is a Minuteman with a laser musket. Needs SalvageBeacons.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - MinutemenSalvageBeacons.esp" destination="HomeUnimprovement - MinutemenSalvageBeacons.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="SalvageBeacons.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Settlement Fast Travel Signs">
+							<description>The signs are in the Travel menu, cost more wood and steel, and need the second rank of V.A.N.S. Needs FTS_FastTravelSettlement.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - FastTravelSigns.esp" destination="HomeUnimprovement - FastTravelSigns.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="FTS_FastTravelSettlement.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="True Perks">
+							<description>Clothing shops, the power armor station, the large water purifier and the Mechanist's large generator ask for the True Perks perk that fits them, and Local Leader says what it builds. Needs TruePerks.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - TruePerks.esp" destination="HomeUnimprovement - TruePerks.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="TruePerks.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="You And What Army 2">
+							<description>A Minutemen guard post costs more. The bunks need Local Leader 1, and the watchtower Local Leader 2. Needs YouAndWhatArmy2.esm.</description>
+							<files>
+								<file source="HomeUnimprovement - YAWA2.esp" destination="HomeUnimprovement - YAWA2.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="YouAndWhatArmy2.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>

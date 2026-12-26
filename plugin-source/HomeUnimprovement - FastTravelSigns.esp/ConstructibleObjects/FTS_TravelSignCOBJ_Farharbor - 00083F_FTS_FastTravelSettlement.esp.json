@@ -1,0 +1,70 @@
+{
+  "FormKey": "00083F:FTS_FastTravelSettlement.esp",
+  "EditorID": "FTS_TravelSignCOBJ_Farharbor",
+  "PickUpSound": "0196B0:Fallout4.esm",
+  "PutDownSound": "0196BA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "This is a Far Harbor map sign for fast travel. Only one can exist per settlement. To craft a new one, you must scrap the existing sign."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "000840:FTS_FastTravelSettlement.esp",
+        "ParameterOneNumber": 83888192
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetInWorldspace",
+        "ParameterOneRecord": "000B0F:DLCCoast.esm",
+        "ParameterOneNumber": 33557263
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "IsInInterior"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0296C0:DLCNukaWorld.esm",
+        "ParameterOneNumber": 169664
+      }
+    }
+  ],
+  "CreatedObject": "000840:FTS_FastTravelSettlement.esp",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000807:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

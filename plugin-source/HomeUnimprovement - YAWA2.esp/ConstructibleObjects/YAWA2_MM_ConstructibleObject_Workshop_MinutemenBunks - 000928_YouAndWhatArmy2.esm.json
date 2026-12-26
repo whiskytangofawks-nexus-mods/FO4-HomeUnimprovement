@@ -1,0 +1,99 @@
+{
+  "FormKey": "000928:YouAndWhatArmy2.esm",
+  "VersionControl": 12411,
+  "EditorID": "YAWA2_MM_ConstructibleObject_Workshop_MinutemenBunks",
+  "PickUpSound": "02B018:Fallout4.esm",
+  "PutDownSound": "02B019:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAA4:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 20
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "058224:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 15
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "A spot for Minutemen patrols to sleep."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "ParameterOneRecord": "03A457:Fallout4.esm",
+        "ParameterOneNumber": 238679
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThanOrEqualTo",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "000927:YouAndWhatArmy2.esm",
+        "ParameterOneNumber": 100665639
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "LocationHasKeyword",
+        "ParameterOneRecord": "083C9A:Fallout4.esm",
+        "ParameterOneNumber": 539802
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "LocationHasKeyword",
+        "ParameterOneRecord": "249FD7:Fallout4.esm",
+        "ParameterOneNumber": 2400215
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04D88D:Fallout4.esm",
+        "ParameterOneNumber": 317581
+      }
+    }
+  ],
+  "CreatedObject": "000927:YouAndWhatArmy2.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "000016:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 301
+    }
+  ]
+}

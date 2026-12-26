@@ -1,0 +1,34 @@
+{
+  "FormKey": "1D2468:Fallout4.esm",
+  "VersionControl": 79108,
+  "EditorID": "LocalLeader02",
+  "Version2": 9,
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Local Leader"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You can build improved workstations and shops"
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "GreaterThanOrEqualTo",
+      "ComparisonValue": 2.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "GetBaseValue",
+        "ParameterOneRecord": "0002C5:Fallout4.esm",
+        "ParameterOneNumber": 709
+      }
+    }
+  ],
+  "Level": 14,
+  "NumRanks": 2,
+  "Playable": true,
+  "Sound": "211CAA:Fallout4.esm",
+  "NextPerk": "04D88D:Fallout4.esm"
+}

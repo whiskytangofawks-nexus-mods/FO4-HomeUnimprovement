@@ -1,0 +1,21 @@
+{
+  "FormKey": "049422:Ketaros_World.esp",
+  "VersionControl": 11565,
+  "EditorID": "_KW_CigarettePack_20",
+  "ObjectBounds": {
+    "First": "-2, -1, 0",
+    "Second": "2, 1, 10"
+  },
+  "PreviewTransform": "248C96:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pack of Cigarettes"
+  },
+  "Model": {
+    "File": "Ketaros_World\\CigarettePack.nif",
+    "Data": "0x0400000000000000000000000000000000000000",
+    "MaterialSwap": "049423:Ketaros_World.esp"
+  },
+  "Value": 12,
+  "Weight": 0.1
+}

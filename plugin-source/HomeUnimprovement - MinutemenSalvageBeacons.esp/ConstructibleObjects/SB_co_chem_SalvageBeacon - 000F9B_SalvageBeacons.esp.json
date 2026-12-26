@@ -1,0 +1,59 @@
+{
+  "FormKey": "000F9B:SalvageBeacons.esp",
+  "VersionControl": 8526,
+  "EditorID": "SB_co_chem_SalvageBeacon",
+  "Components": [
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FA9C:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Place a Salvage Beacon in a container to have your settlers bring the contents back to your workshop."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "ParameterOneRecord": "03A457:Fallout4.esm",
+        "ParameterOneNumber": 238679
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "1D2468:Fallout4.esm",
+        "ParameterOneNumber": 1909864
+      }
+    }
+  ],
+  "CreatedObject": "000F9A:SalvageBeacons.esp",
+  "WorkbenchKeyword": "102158:Fallout4.esm",
+  "Categories": [
+    "06980C:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

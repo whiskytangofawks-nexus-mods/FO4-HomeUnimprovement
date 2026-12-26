@@ -1,0 +1,25 @@
+{
+  "FormKey": "0036F0:AtomicRadio.esp",
+  "VersionControl": 8400,
+  "EditorID": "AtomicRadio_workshop_recipe",
+  "Components": [
+    {
+      "Component": "000024:HomeUnimprovement.esp",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Tuned to Atomic Radio."
+  },
+  "CreatedObject": "003E8A:AtomicRadio.esp",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "16AC69:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}
