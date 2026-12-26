@@ -1,4 +1,4 @@
 {"version":1,"steps":[
 {"copy":["MCM","Scripts"]},
-{"compile":["HomeUnimprovement.esp"]}
+{"compile":["HomeUnimprovement.esp","HomeUnimprovement - RuinedHandmadeTurrets.esp"]}
 ]}

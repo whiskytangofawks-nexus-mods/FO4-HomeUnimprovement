@@ -1,0 +1,88 @@
+{
+  "FormKey": "0D34D2:Fallout4.esm",
+  "EditorID": "workshop_co_TurretLaser",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "187A8E:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "1A8A88:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0C1897:Fallout4.esm",
+      "Count": 25
+    },
+    {
+      "Component": "154AD3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0264D9:Fallout4.esm",
+        "ParameterOneNumber": 156889
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "19A7F2:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "MenuArtObject": "0C01C8:Fallout4.esm",
+  "Categories": [
+    "1DE915:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 40
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "FormKey": "000F9C:ruined_handmadeturrets.esp",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 9835,
+  "EditorID": "ruined_WorkshopTurret_Handmade_Mk1",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "workshopobjectactorscript"
+      },
+      {
+        "Name": "workshopobjectscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "WorkshopParent",
+            "Object": "02058E:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "PreviewTransform": "1A7271:Fallout4.esm",
+  "Flags": [
+    "Essential"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 20
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3360",
+  "Unknown": 19822,
+  "Factions": [
+    {
+      "Faction": "01C21C:Fallout4.esm"
+    },
+    {
+      "Faction": "0337F3:Fallout4.esm"
+    }
+  ],
+  "Voice": "0CE9A1:Fallout4.esm",
+  "DefaultTemplate": "11131C:Fallout4.esm",
+  "TemplateActors": {
+    "AiPackagesTemplate": "11131C:Fallout4.esm",
+    "InventoryTemplate": "0B28D7:Fallout4.esm",
+    "DefPackListTemplate": "11131C:Fallout4.esm",
+    "AttackDataTemplate": "11131C:Fallout4.esm"
+  },
+  "Race": "1A6D64:Fallout4.esm",
+  "Skin": "19EFE0:Fallout4.esm",
+  "FarAwayModel": "19EFE0:Fallout4.esm",
+  "AttackRace": "0A563A:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "02A6FC:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "0A2776:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1504FC:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm",
+      "Value": 2.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 200.0
+    },
+    {
+      "ActorValue": "129A8C:Fallout4.esm",
+      "Value": 1.0
+    },
+    {
+      "ActorValue": "000333:Fallout4.esm",
+      "Value": 8.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 50.0
+    }
+  ],
+  "NativeTerminal": "0F9E19:Fallout4.esm",
+  "Aggression": "Aggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "0A56F5:Fallout4.esm",
+    "1A6D68:Fallout4.esm",
+    "0F9E1A:Fallout4.esm",
+    "054BA4:Fallout4.esm",
+    "0212FE:Fallout4.esm"
+  ],
+  "AttachParentSlots": [
+    "1A6D6A:Fallout4.esm",
+    "1A6D6B:Fallout4.esm"
+  ],
+  "ObjectTemplates": [
+    {
+      "IsEditorOnly": true,
+      "Name": {
+        "TargetLanguage": "English",
+        "Value": "Handmade Pipe MkI"
+      },
+      "Includes": [
+        {
+          "Mod": "000F9B:ruined_handmadeturrets.esp",
+          "DontUseAll": true
+        }
+      ]
+    }
+  ],
+  "Class": "123E22:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Handmade Pipe Turret MkI"
+  },
+  "CalculatedHealth": 25,
+  "CalculatedActionPoints": 50,
+  "FarAwayModelDistance": 200,
+  "GearedUpWeapons": 1,
+  "Unused": 54,
+  "HairColor": "0A042E:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

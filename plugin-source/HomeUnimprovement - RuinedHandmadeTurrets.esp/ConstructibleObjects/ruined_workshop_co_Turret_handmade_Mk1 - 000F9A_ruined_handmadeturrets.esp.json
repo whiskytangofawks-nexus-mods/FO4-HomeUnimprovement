@@ -1,0 +1,73 @@
+{
+  "FormKey": "000F9A:ruined_handmadeturrets.esp",
+  "VersionControl": 9819,
+  "EditorID": "ruined_workshop_co_Turret_handmade_Mk1",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FAB4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "04CE87:Fallout4.esm",
+      "Count": 50
+    },
+    {
+      "Component": "1A8A96:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "154AD3:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "15C836:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000F9C:ruined_handmadeturrets.esp",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "MenuArtObject": "0C01C8:Fallout4.esm",
+  "Categories": [
+    "1DE915:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 10
+    }
+  ],
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "04A0DA:Fallout4.esm",
+        "ParameterOneNumber": 303322
+      }
+    }
+  ]
+}

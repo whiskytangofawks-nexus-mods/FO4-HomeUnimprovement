@@ -1,0 +1,88 @@
+{
+  "FormKey": "22B59E:Fallout4.esm",
+  "EditorID": "workshop_co_TurretLaserHeavy",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "187A90:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "00002E:HomeUnimprovement.esp",
+      "Count": 1
+    },
+    {
+      "Component": "1A8A88:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0C1897:Fallout4.esm",
+      "Count": 100
+    },
+    {
+      "Component": "154AD3:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0264DB:Fallout4.esm",
+        "ParameterOneNumber": 156891
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
+    }
+  ],
+  "CreatedObject": "22B59D:Fallout4.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "MenuArtObject": "0C01C8:Fallout4.esm",
+  "Categories": [
+    "1DE915:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 42
+    }
+  ]
+}
