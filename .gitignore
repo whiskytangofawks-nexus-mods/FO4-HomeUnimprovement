@@ -1,3 +1,11 @@
-/MCM/Config/HomeUnimprovement/config.json
-/Scripts/PSCActivateLinkedContainer.pex
-/Scripts/Source/User/PSCActivateLinkedContainer.psc
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Home Unimprovement.manifest.json
+!/MCM/
+!/MCM/**
+!/Scripts/
+!/Scripts/**
