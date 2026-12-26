@@ -1,0 +1,26 @@
+{
+  "FormKey": "000808:HomeUnimprovement.esp",
+  "EditorID": "workshopScrapRecipe_Skeleton",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Scrap Skeleton"
+  },
+  "Items": [
+    "08B675:Fallout4.esm",
+    "0E1B85:Fallout4.esm",
+    "08E470:Fallout4.esm",
+    "08E471:Fallout4.esm",
+    "08B214:Fallout4.esm",
+    "1A4D3F:Fallout4.esm",
+    "1A4D3E:Fallout4.esm",
+    "1A4D45:Fallout4.esm",
+    "1A4D44:Fallout4.esm",
+    "08B213:Fallout4.esm",
+    "1A4D43:Fallout4.esm",
+    "1A4D42:Fallout4.esm",
+    "1A4D41:Fallout4.esm",
+    "1A4D40:Fallout4.esm",
+    "0AB6AA:Fallout4.esm",
+    "01D993:Fallout4.esm"
+  ]
+}

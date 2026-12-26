@@ -1,0 +1,43 @@
+{
+  "FormKey": "000809:HomeUnimprovement.esp",
+  "EditorID": "workshop_co_ScrapSkeleton",
+  "Components": [
+    {
+      "Component": "0347E1:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0347E4:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0347E5:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0347E7:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0347E8:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "0347E9:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CreatedObject": "000808:HomeUnimprovement.esp",
+  "Categories": [
+    "106D8F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

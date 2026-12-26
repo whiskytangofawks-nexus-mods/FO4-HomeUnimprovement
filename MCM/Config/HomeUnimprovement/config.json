@@ -12,57 +12,12 @@
       "type": "text"
     },
     {
-      "text": "Allow Structure Crafting",
+      "text": "Allow Vanilla Workshop Crafting",
       "type": "switcher",
-      "help": "Enables crafting of workshop structures",
+      "help": "Brings back the build menu's vanilla recipes: structures, furniture, decorations, power, cages and raider items",
       "valueOptions": {
         "sourceType": "GlobalValue",
         "sourceForm": "HomeUnimprovement.esp|0800"
-      }
-    },
-	{
-      "text": "Allow Furniture Crafting",
-      "type": "switcher",
-      "help": "Enables crafting of workshop furniture",
-      "valueOptions": {
-        "sourceType": "GlobalValue",
-        "sourceForm": "HomeUnimprovement.esp|0801"
-      }
-    },
-	{
-      "text": "Allow Decoration Crafting",
-      "type": "switcher",
-      "help": "Enables crafting of workshop decorations",
-      "valueOptions": {
-        "sourceType": "GlobalValue",
-        "sourceForm": "HomeUnimprovement.esp|0802"
-      }
-    },
-	{
-      "text": "Allow Power Crafting",
-      "type": "switcher",
-      "help": "Enables crafting of all workshop power items",
-      "valueOptions": {
-        "sourceType": "GlobalValue",
-        "sourceForm": "HomeUnimprovement.esp|0803"
-      }
-    },
-	{
-      "text": "Allow Cages Crafting",
-      "type": "switcher",
-      "help": "Enables crafting of workshop cages",
-      "valueOptions": {
-        "sourceType": "GlobalValue",
-        "sourceForm": "HomeUnimprovement.esp|0804"
-      }
-    },
-		{
-      "text": "Allow Raider Crafting",
-      "type": "switcher",
-      "help": "Enables crafting of workshop raider items",
-      "valueOptions": {
-        "sourceType": "GlobalValue",
-        "sourceForm": "HomeUnimprovement.esp|0805"
       }
     }
   ]

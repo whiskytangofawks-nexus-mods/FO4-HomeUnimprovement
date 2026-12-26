@@ -36,8 +36,8 @@
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "Function": "GetGlobalValue",
-        "ParameterOneRecord": "000802:HomeUnimprovement.esp",
-        "ParameterOneNumber": 117442562
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
       }
     }
   ],
