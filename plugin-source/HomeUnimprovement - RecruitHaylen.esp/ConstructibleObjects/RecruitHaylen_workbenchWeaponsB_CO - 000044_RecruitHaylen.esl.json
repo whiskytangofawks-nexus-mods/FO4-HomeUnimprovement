@@ -1,0 +1,84 @@
+{
+  "FormKey": "000044:RecruitHaylen.esl",
+  "VersionControl": 11659,
+  "EditorID": "RecruitHaylen_workbenchWeaponsB_CO",
+  "PickUpSound": "03DFD9:Fallout4.esm",
+  "PutDownSound": "03DFDA:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "01FAB0:Fallout4.esm",
+      "Count": 4
+    },
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 7
+    },
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "If Haylen is assigned to it, she can craft high-tech weapons. Weapons are automatically being transferred to the Workbench."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "1D2468:Fallout4.esm",
+        "ParameterOneNumber": 1909864
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000042:RecruitHaylen.esl",
+        "ParameterOneNumber": 16777282
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "000040:RecruitHaylen.esl",
+        "ParameterOneNumber": 16777280
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "000041:RecruitHaylen.esl",
+        "ParameterOneNumber": 16777281
+      }
+    }
+  ],
+  "CreatedObject": "000041:RecruitHaylen.esl",
+  "WorkbenchKeyword": "12E2C8:Fallout4.esm",
+  "Categories": [
+    "000020:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

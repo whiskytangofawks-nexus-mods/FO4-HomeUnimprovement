@@ -1,6 +1,6 @@
 {"version":1,"steps":[
 {"copy":["MCM","Scripts","fomod"]},
-{"compile":["HomeUnimprovement.esp","HomeUnimprovement - RuinedHandmadeTurrets.esp","HomeUnimprovement - YAWA2.esp","HomeUnimprovement - MinutemenSalvageBeacons.esp","HomeUnimprovement - AtomicRadio.esp","HomeUnimprovement - KetarosWorld.esp","HomeUnimprovement - RecruitSierra.esp","HomeUnimprovement - TruePerks.esp","HomeUnimprovement - FastTravelSigns.esp"]},
+{"compile":["HomeUnimprovement.esp","HomeUnimprovement - RuinedHandmadeTurrets.esp","HomeUnimprovement - YAWA2.esp","HomeUnimprovement - MinutemenSalvageBeacons.esp","HomeUnimprovement - AtomicRadio.esp","HomeUnimprovement - KetarosWorld.esp","HomeUnimprovement - RecruitHaylen.esp","HomeUnimprovement - RecruitSierra.esp","HomeUnimprovement - RecruitVirgil.esp","HomeUnimprovement - TruePerks.esp","HomeUnimprovement - FastTravelSigns.esp"]},
 {"command":["zip","-q","-r","-X","-FS","${source}/release.zip","."]},
 {"fomod":true}
 ]}
