@@ -119,8 +119,9 @@ def test_a_file_changes_the_data(tmp_path: Path) -> None:
     assert config.parts['c_Radio'] == () and config.parts['c_Tools']
 
 
-@pytest.mark.parametrize('text', ['typo = 1', 'keep_menus = 1', '[patch]\ntypo = 1'])
-def test_a_change_the_patcher_does_not_know_is_refused(tmp_path: Path, text: str) -> None:
+@pytest.mark.parametrize('text', ['typo = 1', 'keep_menus = 1', 'keep_plugins = [1]', '[patch]\ntypo = 1', '[patch]\nplugin = 5',
+                                  '[parts]\nc_Tools = "hammer"', '[parts]\nc_New = "hammer"'])
+def test_a_change_the_patcher_cannot_use_is_refused(tmp_path: Path, text: str) -> None:
     changes = tmp_path / 'changes.toml'
     changes.write_text(text, encoding='utf-8')
     with pytest.raises(ValueError):

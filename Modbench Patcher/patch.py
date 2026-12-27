@@ -29,13 +29,24 @@ BATCH = 1000
 log = logging.getLogger('homeunimprovement')
 
 
+def _is_names(value: object) -> bool:
+    return isinstance(value, list) and all(isinstance(name, str) for name in value)
+
+
+def _fits(shipped: object, value: object) -> bool:
+    return _is_names(value) if isinstance(shipped, list) else type(value) is type(shipped)
+
+
 def _changed(name: str, shipped: Any, value: Any) -> Any:
-    if type(value) is not type(shipped):
+    if not _fits(shipped, value):
         raise ValueError(f'{name} cannot be {value!r}.')
     if not isinstance(shipped, dict):
         return value
     if name == 'patch' and (unknown := value.keys() - shipped.keys()):
         raise ValueError(f'The patcher has no {name}.{", ".join(sorted(unknown))} to change.')
+    for key, held in value.items():
+        if not _fits(shipped.get(key, []), held):
+            raise ValueError(f'{name}.{key} cannot be {held!r}.')
     return shipped | value
 
 
@@ -105,7 +116,6 @@ def main() -> None:
     plugin = medit.make_patch_plugin(config.plugin, config.mod, records, flags=['Small'], replace=True)
     for diagnostic in plugin.diagnostics:
         log.warning('%s: %s', diagnostic.form_key, diagnostic.message)
-    # The patcher's own folder is a mod's, so only a run with changes leaves its report, beside them.
     if changes is not None:
         changes.with_name(REPORT).write_text('\n'.join(report(patched)) + '\n', encoding='utf-8')
     log.info('%d recipes off the menu, %d radios, %d junk items', len(patched.switched) + len(patched.hidden), len(patched.radios), len(patched.junk))
