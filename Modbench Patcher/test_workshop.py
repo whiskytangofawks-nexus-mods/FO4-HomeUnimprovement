@@ -7,6 +7,7 @@ from patch import load
 from workshop import (
     RADIO,
     RADIO_MENU,
+    SCRAP_MENU,
     SCRAPPED_RADIOS,
     SWITCH,
     Config,
@@ -50,10 +51,17 @@ def test_another_mods_recipe_goes_behind_the_switch_with_its_own_conditions_kept
 
 
 @pytest.mark.parametrize('stays', [
-    recipe(Categories=[QUEST]), recipe(Categories=None), recipe(editor_id='trap'), recipe(form_key='000001:SBS - Farm.esp'),
+    recipe(Categories=[QUEST]), recipe(editor_id='trap'), recipe(form_key='000001:SBS - Farm.esp'),
     recipe(WorkbenchKeyword='chemistry'), recipe(CreatedObject=None), recipe(Conditions=[OFF])])
 def test_a_recipe_stays_as_it_is(stays: Copy) -> None:
-    assert patched(stays) == Patched((), (), (), None)
+    assert patched(stays) == Patched((), (), (), (), None)
+
+
+@pytest.mark.parametrize('menus', [None, []])
+def test_a_recipe_with_no_menu_becomes_a_scrap_recipe(menus: list[str] | None) -> None:
+    result = patched(recipe(Categories=menus))
+    assert [held.body for held in result.hidden] == [{'CreatedObject': 'chair', 'Categories': [SCRAP_MENU], 'Components': STEEL}]
+    assert not result.switched
 
 
 def test_a_recipe_home_unimprovement_keeps_stays_when_another_mod_changes_it() -> None:

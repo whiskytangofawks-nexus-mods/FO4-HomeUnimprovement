@@ -90,6 +90,7 @@ def report(patched: Patched) -> list[str]:
     def rows(held: Iterable[Copy]) -> list[str]:
         return sorted(f'{copy.editor_id}\t{copy.plugin}' for copy in held)
     return ['# The recipes that go behind the switch', *rows(patched.switched), '', '# The radios', *rows(patched.radios),
+            '', '# The recipes that only scrapping uses', *rows(patched.hidden),
             '', '# The junk whose parts change', *rows(patched.junk)]
 
 
@@ -98,7 +99,7 @@ def main() -> None:
     changes = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     config = load(changes)
     patched = plan(fetch((config.plugin, *config.built_later)), config)
-    records = [held.body for held in (*patched.switched, *patched.radios, *patched.junk)]
+    records = [held.body for held in (*patched.switched, *patched.radios, *patched.hidden, *patched.junk)]
     if patched.scrapped_radios is not None:
         records.append(patched.scrapped_radios)
     plugin = medit.make_patch_plugin(config.plugin, config.mod, records, flags=['Small'], replace=True)
@@ -107,7 +108,7 @@ def main() -> None:
     # The patcher's own folder is a mod's, so only a run with changes leaves its report, beside them.
     if changes is not None:
         changes.with_name(REPORT).write_text('\n'.join(report(patched)) + '\n', encoding='utf-8')
-    log.info('%d recipes off the menu, %d radios, %d junk items', len(patched.switched), len(patched.radios), len(patched.junk))
+    log.info('%d recipes off the menu, %d radios, %d junk items', len(patched.switched) + len(patched.hidden), len(patched.radios), len(patched.junk))
 
 
 if __name__ == '__main__':

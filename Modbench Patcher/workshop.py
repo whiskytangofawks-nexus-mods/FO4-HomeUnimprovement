@@ -13,6 +13,7 @@ OWN_PATCHES = 'HomeUnimprovement - '
 SWITCH = f'000800:{HOME_UNIMPROVEMENT}'
 RADIO = f'000024:{HOME_UNIMPROVEMENT}'
 RADIO_MENU = '16AC69:Fallout4.esm'
+SCRAP_MENU = '106D8F:Fallout4.esm'
 SCRAPPED_RADIOS = '2462E3:Fallout4.esm'
 RADIO_WORD = 'radio'
 WORKBENCH = 'WorkbenchKeyword'
@@ -63,6 +64,7 @@ class World:
 class Patched:
     switched: tuple[Copy, ...]
     radios: tuple[Copy, ...]
+    hidden: tuple[Copy, ...]
     junk: tuple[Copy, ...]
     scrapped_radios: JsonRecord | None
 
@@ -104,12 +106,11 @@ def _switched(recipe: Copy) -> Copy:
 def _stays(recipe: Copy, config: Config) -> bool:
     menus = recipe.body.get(CATEGORIES) or []
     origin = recipe.form_key.partition(':')[2]
-    # The build menu does not show a recipe with no menu: it says only what an object gives when scrapped.
-    return not menus or not config.keep_menus.isdisjoint(menus) or recipe.editor_id in config.keep_recipes or origin.startswith(config.keep_plugins)
+    return not config.keep_menus.isdisjoint(menus) or recipe.editor_id in config.keep_recipes or origin.startswith(config.keep_plugins)
 
 
-def _plan_recipes(world: World, config: Config) -> tuple[list[Copy], list[Copy]]:
-    switched, radios = [], []
+def _plan_recipes(world: World, config: Config) -> tuple[list[Copy], list[Copy], list[Copy]]:
+    switched, radios, hidden = [], [], []
     for record in _records(world.recipes):
         recipe = record.winner
         if recipe.body.get(WORKBENCH) not in world.benches or _is_off(recipe):
@@ -119,11 +120,16 @@ def _plan_recipes(world: World, config: Config) -> tuple[list[Copy], list[Copy]]
                 switched.append(_switched(recipe))
         elif _stays(recipe, config):
             continue
+        elif not recipe.body.get(CATEGORIES):
+            # The game lists a workshop recipe with no menu under Miscellaneous. A scrap recipe needs no workbench.
+            scrap = _changed(recipe, **{CATEGORIES: [SCRAP_MENU]})
+            del scrap.body[WORKBENCH]
+            hidden.append(scrap)
         elif _names(world.made_names.get(recipe.body[CREATED_OBJECT], ''), [RADIO_WORD]):
             radios.append(_changed(recipe, **{COMPONENTS: [{'Component': RADIO, 'Count': 1}], CATEGORIES: [RADIO_MENU]}))
         else:
             switched.append(_switched(recipe))
-    return switched, radios
+    return switched, radios, hidden
 
 
 def _parts(item: Copy, by_name: Mapping[str, object], world: World, config: Config) -> object:
@@ -158,8 +164,8 @@ def _plan_junk(world: World, config: Config) -> Iterator[Copy]:
 def plan(world: World, config: Config) -> Patched:
     if unknown := config.parts.keys() - world.components.keys():
         raise ValueError(f'The load order has no component {", ".join(sorted(unknown))}.')
-    switched, radios = _plan_recipes(world, config)
+    switched, radios, hidden = _plan_recipes(world, config)
     scrapped = world.scrapped_radios[ITEMS]
     added = [made for made in dict.fromkeys(radio.body[CREATED_OBJECT] for radio in radios) if made not in scrapped]
-    return Patched(tuple(switched), tuple(radios), tuple(_plan_junk(world, config)),
+    return Patched(tuple(switched), tuple(radios), tuple(hidden), tuple(_plan_junk(world, config)),
                    world.scrapped_radios | {ITEMS: [*scrapped, *added]} if added else None)
