@@ -1,0 +1,26 @@
+# A file named to patch.py holds changes to this data. Its lists replace these. Its tables add to these, and a name in both takes the file's value.
+
+# The menus whose recipes stay, as the FormKeys of their keywords: quests, scrapping and wires.
+keep_menus = ["11FBD3:Fallout4.esm", "106D8F:Fallout4.esm", "16AC68:Fallout4.esm"]
+# The recipes that stay, by EditorID. Recruit Sierra's quest asks for her mixers.
+keep_recipes = ["workshop_co_TrapRadiation", "workshop_co_TrapElectricalArc", "workshop_co_TrapFlamethrower01", "RecruitSierra_SierraMixerStation_CO"]
+# The plugins whose recipes stay, by how their file names start: Settler Built Settlements' plans.
+keep_plugins = ["SettlerBuiltSettlements", "SBS"]
+# Junk named with one of these words gives nothing when scrapped.
+no_parts = ["cigarette", "cigarettes"]
+
+[patch]
+plugin = "Home Unimprovement - Patch.esp"
+mod = "Home Unimprovement - Patch"
+# Plugins built from what the patch makes: the patch reads the load order without them.
+built_later = []
+
+# Junk named with one of these words gives one of the component, and nothing else.
+[parts]
+c_Radio = ["radio"]
+c_Tools = ["hammer", "pliers", "stapler", "drill", "wrench", "saw", "paintbrush", "scissors", "screwdriver"]
+c_Electric_Motor = ["fan"]
+c_CookingPan = ["cooking pan", "cooking pot", "frying pan"]
+c_MedicalEquipment = ["bonesaw", "scalpel"]
+c_ChemistrySet = ["beaker"]
+c_Pillow = ["pillow"]
