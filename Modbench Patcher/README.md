@@ -2,7 +2,7 @@
 
 Makes a patch that holds the other mods in your load order to Home Unimprovement's build menu:
 
-- Their build recipes go off the menu, and come back with the switch in Home Unimprovement's settings. Quest recipes, what scrapping gives, wires, three traps and Settler Built Settlements' plans stay.
+- Their build recipes go off the menu, and come back with the switch in Home Unimprovement's settings. Quest recipes, what scrapping gives, wires and Settler Built Settlements' plans stay.
 - A radio takes one radio to build, and gives one when scrapped.
 - Junk that is a part gives the part: a hammer gives tools, and a desk fan a motor.
 
