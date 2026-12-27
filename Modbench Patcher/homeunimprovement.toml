@@ -5,8 +5,6 @@ keep_menus = ["11FBD3:Fallout4.esm", "106D8F:Fallout4.esm", "16AC68:Fallout4.esm
 # The recipes that stay, by EditorID: what a quest asks for or unlocks.
 keep_recipes = [
     "RecruitSierra_SierraMixerStation_CO",
-    "RecruitHaylen_workbenchWeaponsA_CO",
-    "RecruitHaylen_workbenchWeaponsB_CO",
     "RecruitVirgil_VirgilWorkbenchChemistryA_CO",
     "RecruitArlen_GiddyupButtercup_CO",
     "f3DNPC_Mail_WorkshopTerminalRecipe",

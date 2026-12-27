@@ -68,25 +68,6 @@
 								</dependencyType>
 							</typeDescriptor>
 						</plugin>
-						<plugin name="Recruit Haylen">
-							<description>Haylen's weapons workbench is in the Crafting Stations menu, under Weapons. Needs RecruitHaylen.esl.</description>
-							<files>
-								<file source="HomeUnimprovement - RecruitHaylen.esp" destination="HomeUnimprovement - RecruitHaylen.esp"/>
-							</files>
-							<typeDescriptor>
-								<dependencyType>
-									<defaultType name="NotUsable"/>
-									<patterns>
-										<pattern>
-											<dependencies operator="And">
-												<fileDependency file="RecruitHaylen.esl" state="Active"/>
-											</dependencies>
-											<type name="Recommended"/>
-										</pattern>
-									</patterns>
-								</dependencyType>
-							</typeDescriptor>
-						</plugin>
 						<plugin name="Recruit Sierra">
 							<description>The two mixers that Sierra's quest asks for are in the Crafting Stations menu, under Cooking. Needs RecruitSierra.esl.</description>
 							<files>
