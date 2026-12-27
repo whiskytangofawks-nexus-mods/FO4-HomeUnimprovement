@@ -20,32 +20,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Flags": [
-        "OR"
-      ],
-      "ComparisonValue": 1.0,
-      "Data": {
-        "MutagenObjectType": "FunctionConditionData",
-        "Function": "GetGlobalValue",
-        "ParameterOneRecord": "013124:DLCCoast.esm",
-        "ParameterOneNumber": 50409764
-      }
-    },
-    {
-      "MutagenObjectType": "ConditionFloat",
-      "Flags": [
-        "OR"
-      ],
-      "ComparisonValue": 1.0,
-      "Data": {
-        "MutagenObjectType": "FunctionConditionData",
-        "Function": "GetGlobalValue",
-        "ParameterOneRecord": "02077D:DLCCoast.esm",
-        "ParameterOneNumber": 50464637
-      }
-    },
-    {
-      "MutagenObjectType": "ConditionFloat",
       "ComparisonValue": 1.0,
       "Data": {
         "MutagenObjectType": "FunctionConditionData",

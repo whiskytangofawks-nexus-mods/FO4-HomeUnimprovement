@@ -20,19 +20,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Flags": [
-        "OR"
-      ],
-      "ComparisonValue": 1.0,
-      "Data": {
-        "MutagenObjectType": "FunctionConditionData",
-        "Function": "GetInCell",
-        "ParameterOneRecord": "000F31:DLCworkshop03.esm",
-        "ParameterOneNumber": 83889969
-      }
-    },
-    {
-      "MutagenObjectType": "ConditionFloat",
       "ComparisonValue": 1.0,
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
