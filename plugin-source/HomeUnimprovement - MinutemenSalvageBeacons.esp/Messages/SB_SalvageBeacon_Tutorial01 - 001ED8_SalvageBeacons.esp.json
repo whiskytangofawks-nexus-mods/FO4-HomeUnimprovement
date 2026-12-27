@@ -1,0 +1,14 @@
+{
+  "FormKey": "001ED8:SalvageBeacons.esp",
+  "VersionControl": 8477,
+  "EditorID": "SB_SalvageBeacon_Tutorial01",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "You can now build a Communications Station in workshop mode (under Settler Stations->Miscellaneous) and Salvage Beacons in the Chemistry Station (under Utility)."
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Tutorial: Build Salvage Radio"
+  },
+  "DisplayTime": 20
+}

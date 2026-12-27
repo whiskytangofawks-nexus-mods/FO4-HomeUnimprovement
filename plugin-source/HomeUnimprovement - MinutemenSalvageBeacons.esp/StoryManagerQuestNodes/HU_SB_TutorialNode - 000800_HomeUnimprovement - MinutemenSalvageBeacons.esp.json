@@ -1,0 +1,15 @@
+{
+  "FormKey": "000800:HomeUnimprovement - MinutemenSalvageBeacons.esp",
+  "EditorID": "HU_SB_TutorialNode",
+  "Parent": "0238DB:Fallout4.esm",
+  "PreviousSibling": "Null",
+  "QuestFlags": [
+    "SharesEvent"
+  ],
+  "MaxConcurrentQuests": 0,
+  "Quests": [
+    {
+      "Quest": "001ED7:SalvageBeacons.esp"
+    }
+  ]
+}

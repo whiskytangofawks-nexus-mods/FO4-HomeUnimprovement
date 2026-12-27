@@ -1,0 +1,111 @@
+{
+  "FormKey": "001ED7:SalvageBeacons.esp",
+  "VersionControl": 8478,
+  "EditorID": "SB_Tutorial",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "SB_Tutorial",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RequiredPerk1",
+            "Object": "04D88D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "RequiredPerk2",
+            "Object": "04D88D:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TutorialMessage01",
+            "Object": "001ED8:SalvageBeacons.esp"
+          }
+        ]
+      }
+    ],
+    "Script": {
+      "Name": "Fragments:Quests:QF_SB_Tutorial_01001ED7",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "SB_SalvageBeaconTutorial01",
+          "Object": "001ED8:SalvageBeacons.esp"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Stage": 10,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_SB_Tutorial_01001ED7",
+        "FragmentName": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "Stage": 20,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_SB_Tutorial_01001ED7",
+        "FragmentName": "Fragment_Stage_0020_Item_00"
+      }
+    ]
+  },
+  "Data": {
+    "Flags": [
+      "RunOnce"
+    ],
+    "Priority": 45,
+    "Unused": 14
+  },
+  "UnusedConditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetQuestCompleted",
+        "ParameterOneRecord": "03A457:Fallout4.esm",
+        "ParameterOneNumber": 238679
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "1D2468:Fallout4.esm",
+        "ParameterOneNumber": 1909864
+      }
+    }
+  ],
+  "Stages": [
+    {
+      "Index": 10,
+      "Flags": [
+        "RunOnStart"
+      ],
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Check if player has perks"
+        }
+      ]
+    },
+    {
+      "Index": 20,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Player has perks"
+        }
+      ]
+    }
+  ],
+  "Aliases": [],
+  "Event": "CLOC"
+}
