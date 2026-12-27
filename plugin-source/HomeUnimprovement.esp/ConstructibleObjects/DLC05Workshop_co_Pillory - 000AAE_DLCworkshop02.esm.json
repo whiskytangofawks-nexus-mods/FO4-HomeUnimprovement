@@ -40,6 +40,16 @@
         "ParameterOneRecord": "249FD7:Fallout4.esm",
         "ParameterOneNumber": 2400215
       }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp",
+        "ParameterOneNumber": 117442560
+      }
     }
   ],
   "CreatedObject": "000AAD:DLCworkshop02.esm",
