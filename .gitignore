@@ -13,3 +13,5 @@
 !/fomod/**
 !/Modbench Patcher/
 !/Modbench Patcher/*.*
+!/.github/
+!/.github/**
