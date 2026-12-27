@@ -1,0 +1,77 @@
+{
+  "FormKey": "029CF5:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_RaiderStoreChems01",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "00000F:Fallout4.esm",
+      "Count": 750
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 3
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Produces income based on your total outpost population. Makes outpost happier."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "00CCC1:DLCNukaWorld.esm",
+        "ParameterOneNumber": 16829633
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetKeywordDataForCurrentLocation",
+        "ParameterOneRecord": "249FD7:Fallout4.esm",
+        "ParameterOneNumber": 2400215
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "RunOnType": "Reference",
+        "Reference": "000014:Fallout4.esm",
+        "Function": "HasPerk",
+        "ParameterOneRecord": "0277D1:DLCNukaWorld.esm",
+        "ParameterOneNumber": 16938961
+      }
+    }
+  ],
+  "CreatedObject": "01E961:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "246F85:Fallout4.esm",
+  "Categories": [
+    "24A00F:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 30
+    }
+  ]
+}

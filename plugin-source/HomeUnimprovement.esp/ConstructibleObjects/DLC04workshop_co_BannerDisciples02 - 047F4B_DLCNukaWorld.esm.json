@@ -1,0 +1,64 @@
+{
+  "FormKey": "047F4B:DLCNukaWorld.esm",
+  "EditorID": "DLC04workshop_co_BannerDisciples02",
+  "PickUpSound": "19E997:Fallout4.esm",
+  "PutDownSound": "19E998:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "1223C7:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Flags": [
+        "OR"
+      ],
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 16779265,
+        "ParameterTwoRecord": "0003E8:Fallout4.esm",
+        "ParameterTwoNumber": 1000
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000801:DLCNukaWorld.esm",
+        "ParameterOneNumber": 16779265,
+        "ParameterTwoRecord": "0005DC:Fallout4.esm",
+        "ParameterTwoNumber": 1500
+      }
+    }
+  ],
+  "CreatedObject": "056A35:DLCNukaWorld.esm",
+  "WorkbenchKeyword": "08280B:Fallout4.esm",
+  "Categories": [
+    "24A07B:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

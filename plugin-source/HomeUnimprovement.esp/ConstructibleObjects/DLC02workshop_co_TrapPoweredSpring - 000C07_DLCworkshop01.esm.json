@@ -1,0 +1,54 @@
+{
+  "FormKey": "000C07:DLCworkshop01.esm",
+  "EditorID": "DLC02workshop_co_TrapPoweredSpring",
+  "PickUpSound": "02B014:Fallout4.esm",
+  "PutDownSound": "02B015:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "03D294:Fallout4.esm",
+      "Count": 3
+    },
+    {
+      "Component": "01FA91:Fallout4.esm",
+      "Count": 5
+    },
+    {
+      "Component": "01FAC2:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FABC:Fallout4.esm",
+      "Count": 2
+    },
+    {
+      "Component": "01FA9B:Fallout4.esm",
+      "Count": 1
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "When powered, impaling spikes are released."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "000800:HomeUnimprovement.esp"
+      }
+    }
+  ],
+  "CreatedObject": "000C06:DLCworkshop01.esm",
+  "WorkbenchKeyword": "05A0C8:Fallout4.esm",
+  "Categories": [
+    "1DE916:Fallout4.esm"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1,
+      "Priority": 60
+    }
+  ]
+}
