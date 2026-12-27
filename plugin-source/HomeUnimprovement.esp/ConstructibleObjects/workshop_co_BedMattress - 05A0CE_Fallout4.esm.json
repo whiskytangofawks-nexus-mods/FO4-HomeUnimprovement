@@ -5,7 +5,7 @@
   "PutDownSound": "02B017:Fallout4.esm",
   "Components": [
     {
-      "Component": "060EC7:Fallout4.esm",
+      "Component": "000045:HomeUnimprovement.esp",
       "Count": 1
     },
     {

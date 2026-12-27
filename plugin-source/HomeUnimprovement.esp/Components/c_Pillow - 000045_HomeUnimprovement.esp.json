@@ -1,0 +1,12 @@
+{
+  "FormKey": "000045:HomeUnimprovement.esp",
+  "EditorID": "c_Pillow",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Pillow"
+  },
+  "CraftingSound": "020A53:Fallout4.esm",
+  "AutoCalcValue": 10,
+  "ScrapItem": "000046:HomeUnimprovement.esp",
+  "ModScrapScalar": "20F37D:Fallout4.esm"
+}
