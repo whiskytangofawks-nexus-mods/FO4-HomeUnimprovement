@@ -1,0 +1,65 @@
+{
+  "FormKey": "000008:RecruitSierra.esl",
+  "VersionControl": 11505,
+  "EditorID": "RecruitSierra_SierraMixerStation_CO",
+  "PickUpSound": "0196B1:Fallout4.esm",
+  "PutDownSound": "0196BB:Fallout4.esm",
+  "Components": [
+    {
+      "Component": "01FAB9:Fallout4.esm",
+      "Count": 1
+    },
+    {
+      "Component": "01FABD:Fallout4.esm",
+      "Count": 4
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "If Sierra's assigned to it, she can mix one random flavored Nuka-Cola per day."
+  },
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetStageDone",
+        "ParameterOneRecord": "000001:RecruitSierra.esl",
+        "ParameterOneNumber": 33554433,
+        "ParameterTwoRecord": "000005:Fallout4.esm",
+        "ParameterTwoNumber": 5
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "CompareOperator": "LessThan",
+      "ComparisonValue": 2.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "000006:RecruitSierra.esl",
+        "ParameterOneNumber": 33554438
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetKeywordDataForCurrentLocation",
+        "ParameterOneRecord": "249FD7:Fallout4.esm",
+        "ParameterOneNumber": 2400215
+      }
+    }
+  ],
+  "CreatedObject": "000006:RecruitSierra.esl",
+  "WorkbenchKeyword": "05B5E3:Fallout4.esm",
+  "Categories": [
+    "000022:HomeUnimprovement.esp"
+  ],
+  "CreatedObjectCounts": [
+    {
+      "Count": 1
+    }
+  ]
+}

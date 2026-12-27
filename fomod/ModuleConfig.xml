@@ -68,6 +68,25 @@
 								</dependencyType>
 							</typeDescriptor>
 						</plugin>
+						<plugin name="Recruit Sierra">
+							<description>The two mixers that Sierra's quest asks for are in the Crafting Stations menu, under Cooking. Needs RecruitSierra.esl.</description>
+							<files>
+								<file source="HomeUnimprovement - RecruitSierra.esp" destination="HomeUnimprovement - RecruitSierra.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="RecruitSierra.esl" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
 						<plugin name="Salvage Beacons">
 							<description>A beacon and its station each take a radio, and need Taking Independence and Local Leader 2. The salvager is a Minuteman with a laser musket. Needs SalvageBeacons.esp.</description>
 							<files>
