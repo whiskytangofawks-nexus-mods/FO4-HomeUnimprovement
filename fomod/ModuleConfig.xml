@@ -144,6 +144,25 @@
 								</dependencyType>
 							</typeDescriptor>
 						</plugin>
+						<plugin name="Settler Built Settlements">
+							<description>Building Supplies is a category of the build menu, and holds the supplies for each settlement's plan. Needs SettlerBuiltSettlements.esp.</description>
+							<files>
+								<file source="HomeUnimprovement - SettlerBuiltSettlements.esp" destination="HomeUnimprovement - SettlerBuiltSettlements.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="SettlerBuiltSettlements.esp" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
 						<plugin name="True Perks">
 							<description>Clothing shops, the power armor station, the large water purifier and the Mechanist's large generator ask for the True Perks perk that fits them, and Local Leader says what it builds. Needs TruePerks.esp.</description>
 							<files>
