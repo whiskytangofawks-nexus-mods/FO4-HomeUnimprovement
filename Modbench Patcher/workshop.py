@@ -44,8 +44,9 @@ class Config:
     keep_menus: frozenset[str]
     keep_recipes: frozenset[str]
     keep_plugins: tuple[str, ...]
-    no_parts: tuple[str, ...]
+    keep_parts: tuple[str, ...]
     parts: Mapping[str, tuple[str, ...]]
+    yields: Mapping[str, Mapping[str, int]]
 
 
 @dataclass(frozen=True)
@@ -87,8 +88,8 @@ def _changed(held: Copy, **fields: object) -> Copy:
     return Copy(held.form_key, held.plugin, held.load_order, held.editor_id, held.name, held.body | fields)
 
 
-def _names(text: str, words: Collection[str]) -> bool:
-    return any(re.search(rf'\b{re.escape(word)}\b', text, re.IGNORECASE) for word in words)
+def _named(text: str, words: Collection[str]) -> list[str]:
+    return [word for word in words if re.search(rf'\b{re.escape(word)}\b', text, re.IGNORECASE)]
 
 
 def _is_off(recipe: Copy) -> bool:
@@ -125,21 +126,32 @@ def _plan_recipes(world: World, config: Config) -> tuple[list[Copy], list[Copy],
             scrap = _changed(recipe, **{CATEGORIES: [SCRAP_MENU]})
             del scrap.body[WORKBENCH]
             hidden.append(scrap)
-        elif _names(world.made_names.get(recipe.body[CREATED_OBJECT], ''), [RADIO_WORD]):
-            radios.append(_changed(recipe, **{COMPONENTS: [{'Component': RADIO, 'Count': 1}], CATEGORIES: [RADIO_MENU]}))
+        elif _named(world.made_names.get(recipe.body[CREATED_OBJECT], ''), [RADIO_WORD]):
+            radios.append(_changed(recipe, **{COMPONENTS: [_component(RADIO)], CATEGORIES: [RADIO_MENU]}))
         else:
             switched.append(_switched(recipe))
     return switched, radios, hidden
 
 
-def _parts(item: Copy, by_name: Mapping[str, object], world: World, config: Config) -> object:
+def _component(form_key: str, count: int = 1) -> JsonRecord:
+    return {'Component': form_key, 'Count': count}
+
+
+def _counts(components: list[JsonRecord] | None) -> dict[str, int]:
+    return {held['Component']: held['Count'] for held in components or []}
+
+
+def _parts(item: Copy, by_name: Mapping[str, list[JsonRecord] | None], world: World, config: Config) -> list[JsonRecord] | None:
     """The components an item of another mod gives."""
     if item.name in by_name:
         return by_name[item.name]
-    if _names(item.name, config.no_parts):
-        return None
-    component = next((component for component, words in config.parts.items() if _names(item.name, words)), None)
-    return item.body[COMPONENTS] if component is None else [{'Component': world.components[component], 'Count': 1}]
+    if words := _named(item.name, (*config.yields, *config.keep_parts)):
+        word = max(words, key=len)
+        if word in config.keep_parts:
+            return item.body[COMPONENTS]
+        return [_component(world.components[component], count) for component, count in config.yields[word].items()] or None
+    component = next((component for component, words in config.parts.items() if _named(item.name, words)), None)
+    return item.body[COMPONENTS] if component is None else [_component(world.components[component])]
 
 
 def _plan_junk(world: World, config: Config) -> Iterator[Copy]:
@@ -154,7 +166,7 @@ def _plan_junk(world: World, config: Config) -> Iterator[Copy]:
             parts = _parts(item, by_name, world, config)
         else:
             continue
-        if parts != held:
+        if _counts(parts) != _counts(held):
             changed = _changed(item, **{COMPONENTS: parts})
             if not parts:
                 del changed.body[COMPONENTS]
@@ -162,7 +174,7 @@ def _plan_junk(world: World, config: Config) -> Iterator[Copy]:
 
 
 def plan(world: World, config: Config) -> Patched:
-    if unknown := config.parts.keys() - world.components.keys():
+    if unknown := {*config.parts, *(component for gives in config.yields.values() for component in gives)} - world.components.keys():
         raise ValueError(f'The load order has no component {", ".join(sorted(unknown))}.')
     switched, radios, hidden = _plan_recipes(world, config)
     scrapped = world.scrapped_radios[ITEMS]

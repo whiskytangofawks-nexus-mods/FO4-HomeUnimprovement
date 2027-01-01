@@ -33,6 +33,10 @@ def _is_names(value: object) -> bool:
     return isinstance(value, list) and all(isinstance(name, str) for name in value)
 
 
+def _is_yield(value: object) -> bool:
+    return isinstance(value, dict) and all(type(count) is int and count > 0 for count in value.values())
+
+
 def _fits(shipped: object, value: object) -> bool:
     return _is_names(value) if isinstance(shipped, list) else type(value) is type(shipped)
 
@@ -45,7 +49,7 @@ def _changed(name: str, shipped: Any, value: Any) -> Any:
     if name == 'patch' and (unknown := value.keys() - shipped.keys()):
         raise ValueError(f'The patcher has no {name}.{", ".join(sorted(unknown))} to change.')
     for key, held in value.items():
-        if not _fits(shipped.get(key, []), held):
+        if not (_is_yield(held) if name == 'yields' else _fits(shipped.get(key, []), held)):
             raise ValueError(f'{name}.{key} cannot be {held!r}.')
     return shipped | value
 
@@ -59,7 +63,8 @@ def load(changes: Path | None = None) -> Config:
     data |= {name: _changed(name, data[name], value) for name, value in changed.items()}
     return Config(plugin=data['patch']['plugin'], mod=data['patch']['mod'], built_later=tuple(data['patch']['built_later']),
                   keep_menus=frozenset(data['keep_menus']), keep_recipes=frozenset(data['keep_recipes']), keep_plugins=tuple(data['keep_plugins']),
-                  no_parts=tuple(data['no_parts']), parts={component: tuple(words) for component, words in data['parts'].items()})
+                  keep_parts=tuple(data['keep_parts']), parts={component: tuple(words) for component, words in data['parts'].items()},
+                  yields={word: {} for word in data['no_parts']} | data['yields'])
 
 
 def _listed(texts: Iterable[str]) -> str:

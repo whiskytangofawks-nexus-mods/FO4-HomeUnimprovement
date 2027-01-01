@@ -5,6 +5,7 @@ Makes a patch that holds the other mods in your load order to Home Unimprovement
 - Their build recipes go off the menu, and come back with the switch in Home Unimprovement's settings. Quest recipes, what scrapping gives, wires and Settler Built Settlements' plans stay.
 - A radio takes one radio to build, and gives one when scrapped.
 - Junk that is a part gives the part: a hammer gives tools, and a desk fan a motor.
+- Junk gives materials only where it holds a usable amount: a can gives nothing, and a bucket gives steel.
 
 It needs [Home Unimprovement](https://www.nexusmods.com/fallout4/mods/76837) and [Modbench](https://www.nexusmods.com/skyrimspecialedition/mods/204847).
 

@@ -11,8 +11,26 @@ keep_recipes = [
 ]
 # The plugins whose recipes stay, by how their file names start: Settler Built Settlements' plans.
 keep_plugins = ["SettlerBuiltSettlements", "SBS"]
-# Junk named with one of these words gives nothing when scrapped.
-no_parts = ["cigarette", "cigarettes"]
+# What junk gives when scrapped, by the words in its name. The longest of the names in no_parts, keep_parts and yields wins. Where none fits, parts decides.
+# Too little to use, so it gives nothing.
+no_parts = [
+    "cigarette", "cigarettes", "cigar box",
+    "can", "bottle", "cup", "teacup", "drinking glass", "shot glass", "pint glass", "saucer", "plate", "bowl", "shaker",
+    "fork", "knife", "spoon", "spatula", "ladle", "colander", "sauce pan lid", "rack", "cutting board", "burger tray", "hot dog tray", "pizza tray", "cafeteria tray",
+    "bugle", "newspaper", "notepad", "note book", "pen", "pencil", "chalk", "clipboard", "yardstick", "ashtray", "picture frame",
+    "toothbrush", "toothpaste", "hairbrush", "dishrag", "clothes hanger", "feather duster", "rat poison", "empty paint can",
+    "empty coolant", "empty blood pack", "iv bag", "wallet", "old keys", "compass", "burnt cable", "spool of cables", "gramophone disk", "charge card",
+    "wooden block", "wooden toy", "blue toy car", "baby rattle", "toy alien", "toy rocketship", "souvenir magnet", "deck of cards", "chessboard", "plastic pumpkin",
+    "one ball", "two ball", "three ball", "four ball", "five ball", "six ball", "seven ball", "eight ball", "nine ball", "ten ball", "eleven ball", "twelve ball",
+    "thirteen ball", "fourteen ball", "fifteen ball", "cue ball", "jimmy hat", "dog tags", "dogtag", "hardened plating", "wild chicken nest",
+    "upper skull", "capless skull", "skull eye socket", "skull faceplate", "skull fragment", "skull cap bone", "human jaw", "femur fragment",
+    "shem drowne's skull", "bruce's head",
+]
+# What its author gave it.
+keep_parts = [
+    "oil can", "paint can", "gas can", "blood can", "can of", "hot plate", "home plate", "silver", "baseball glove", "baseball base", "coolant cap",
+    "military-grade duct tape", "perfume bottle", "buffout bottle", "signal lamp",
+]
 
 [patch]
 plugin = "Home Unimprovement - Patch.esp"
@@ -29,3 +47,75 @@ c_CookingPan = ["cooking pan", "cooking pot", "frying pan"]
 c_MedicalEquipment = ["bonesaw", "scalpel"]
 c_ChemistrySet = ["beaker"]
 c_Pillow = ["pillow"]
+
+# Junk with one of these names gives this.
+[yields]
+# Bulky, so worth carrying.
+"bucket" = { c_Steel = 4 }
+"connecting rod" = { c_Steel = 5 }
+"tube flange" = { c_Steel = 5 }
+"torque rod end" = { c_Steel = 3 }
+"car gear" = { c_Steel = 2 }
+"jug" = { c_Steel = 5 }
+"steel ball" = { c_Steel = 12 }
+"extinguisher" = { c_Steel = 6, c_Rubber = 2, c_Asbestos = 4 }
+"toaster" = { c_Steel = 3, c_Springs = 2 }
+"shovel" = { c_Steel = 4, c_Wood = 3 }
+"hoe" = { c_Steel = 4, c_Wood = 3 }
+"bag of cement" = { c_Concrete = 8 }
+"vase" = { c_Ceramic = 3 }
+"glass barrel" = { c_Glass = 4 }
+"glass bud" = { c_Glass = 4 }
+"glass flared" = { c_Glass = 4 }
+"glass rounded" = { c_Glass = 4 }
+"glass vaulted" = { c_Glass = 4 }
+"umbrella stand" = { c_Ceramic = 4 }
+"garden gnome" = { c_Ceramic = 4 }
+"american flag" = { c_Cloth = 5, c_Wood = 2 }
+"veteran's flag" = { c_Cloth = 5, c_Wood = 2 }
+"cotton yarn" = { c_Cloth = 2 }
+"lamp" = { c_Glass = 3, c_Copper = 1 }
+"nuka-cola lamp" = { c_Glass = 4, c_Copper = 2 }
+"nuka-cola cherry lamp" = { c_Glass = 4, c_Copper = 2 }
+"nuka-cola quantum lamp" = { c_Glass = 4, c_Copper = 2 }
+"pre-war lamp" = { c_Glass = 3, c_Copper = 4 }
+"lantern" = { c_Glass = 3, c_Oil = 2, c_Steel = 3 }
+
+# Small, so it gives only what is worth finding in it.
+"tray" = { c_Aluminum = 1 }
+"duct tape" = { c_Adhesive = 1 }
+"pack of duct tape" = { c_Adhesive = 4 }
+"electric tape" = { c_Adhesive = 3 }
+"used oil can" = { c_Oil = 1 }
+"baseball" = { c_Cork = 2 }
+"toy car" = { c_Screws = 1 }
+"toy truck" = { c_Screws = 1 }
+"new toy truck" = { c_Screws = 2 }
+"gold plated flip lighter" = { c_Gold = 1, c_Oil = 1 }
+"unused flip lighter" = { c_Oil = 1, c_Springs = 1 }
+"handcuffs" = { c_Screws = 1, c_Springs = 1 }
+"pepper mill" = { c_Screws = 1 }
+"power relay coil" = { c_Copper = 2 }
+"spark plug" = { c_Copper = 1 }
+"fancy hairbrush" = { c_Silver = 2 }
+"silver hairbrush" = { c_Silver = 2 }
+"enhanced targeting card" = { c_Circuitry = 2, c_Silver = 1 }
+"tv remote" = { c_Circuitry = 1 }
+"robot repair kit" = { c_Circuitry = 1 }
+"night light" = { c_NuclearMaterial = 1, c_Aluminum = 1 }
+"oven mitt" = { c_Asbestos = 1 }
+"coolant" = { c_Acid = 2 }
+"turpentine" = { c_Antiseptic = 2 }
+
+# Only the materials that fit the object.
+"coffee pot" = { c_Steel = 2, c_Plastic = 1 }
+"luxobrew coffee pot" = { c_Steel = 3, c_Plastic = 2 }
+"teapot" = { c_Ceramic = 5 }
+"abraxo cleaner" = { c_Acid = 1, c_Antiseptic = 2 }
+"abraxo cleaner industrial grade" = { c_Acid = 2, c_Antiseptic = 4 }
+"bag of fertilizer" = { c_Fertilizer = 4 }
+"blast radius board game" = { c_NuclearMaterial = 1 }
+"crystal liquor decanter" = { c_Crystal = 4 }
+"fishing rod" = { c_Gears = 2, c_Springs = 1, c_Fiberglass = 1 }
+"jangles the moon monkey" = { c_Cloth = 3 }
+"life preserver" = { c_Plastic = 3, c_Fiberglass = 1 }
